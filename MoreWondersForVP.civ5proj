@@ -176,6 +176,12 @@ Currently compatible with VP 4.4.X.</Description>
         <Description>Overriding functions</Description>
         <FileName>2.NaturalWonders/DefaultFiles/ASP_replacement.lua</FileName>
       </Content>
+      <Content>
+        <Type>InGameUIAddin</Type>
+        <Name>ResourceSpawn</Name>
+        <Description>Spawning new resource on map</Description>
+        <FileName>Resources/ResourceSpawn.lua</FileName>
+      </Content>
     </ModContent>
     <ModDependencies>
       <Association>
@@ -3644,15 +3650,27 @@ Currently compatible with VP 4.4.X.</Description>
       <SubType>Lua</SubType>
       <ImportIntoVFS>False</ImportIntoVFS>
     </Content>
-    <Content Include="2.NaturalWonders\Art\Models\MarianaTrench\Model3\marianas trench.dds">
+    <Content Include="2.NaturalWonders\Art\Models\MarianaTrench\Model2_ghosttoast\marianas trench.dds">
       <SubType>Lua</SubType>
       <ImportIntoVFS>True</ImportIntoVFS>
     </Content>
-    <Content Include="2.NaturalWonders\Art\Models\MarianaTrench\Model3\marianas_trench.gr2">
+    <Content Include="2.NaturalWonders\Art\Models\MarianaTrench\Model2_ghosttoast\marianas_trench.gr2">
       <SubType>Lua</SubType>
       <ImportIntoVFS>True</ImportIntoVFS>
     </Content>
-    <Content Include="2.NaturalWonders\Art\Models\MarianaTrench\Model3\mariana_trench.fxsxml">
+    <Content Include="2.NaturalWonders\Art\Models\MarianaTrench\Model2_ghosttoast\mariana_trench.fxsxml">
+      <SubType>Lua</SubType>
+      <ImportIntoVFS>True</ImportIntoVFS>
+    </Content>
+    <Content Include="2.NaturalWonders\Art\Models\MarianaTrench\Model3_tomatekh\TomatekhTrench.fxsxml">
+      <SubType>Lua</SubType>
+      <ImportIntoVFS>True</ImportIntoVFS>
+    </Content>
+    <Content Include="2.NaturalWonders\Art\Models\MarianaTrench\Model3_tomatekh\TomatekhTrench.dds">
+      <SubType>Lua</SubType>
+      <ImportIntoVFS>True</ImportIntoVFS>
+    </Content>
+    <Content Include="2.NaturalWonders\Art\Models\MarianaTrench\Model3_tomatekh\TomatekhTrench.gr2">
       <SubType>Lua</SubType>
       <ImportIntoVFS>True</ImportIntoVFS>
     </Content>
@@ -4156,6 +4174,10 @@ Currently compatible with VP 4.4.X.</Description>
       <SubType>Lua</SubType>
       <ImportIntoVFS>True</ImportIntoVFS>
     </Content>
+    <Content Include="Resources\ResourceSpawn.lua">
+      <SubType>Lua</SubType>
+      <ImportIntoVFS>False</ImportIntoVFS>
+    </Content>
     <Content Include="Resources\ResourcesDefinitions.sql">
       <SubType>Lua</SubType>
       <ImportIntoVFS>False</ImportIntoVFS>
@@ -4286,7 +4308,8 @@ Currently compatible with VP 4.4.X.</Description>
     <Folder Include="2.NaturalWonders\Art\Models\LakeRetba\" />
     <Folder Include="2.NaturalWonders\Art\Models\LakeRetba\Model\" />
     <Folder Include="2.NaturalWonders\Art\Models\MarianaTrench\Model1_unused" />
-    <Folder Include="2.NaturalWonders\Art\Models\MarianaTrench\Model3" />
+    <Folder Include="2.NaturalWonders\Art\Models\MarianaTrench\Model2_ghosttoast" />
+    <Folder Include="2.NaturalWonders\Art\Models\MarianaTrench\Model3_tomatekh" />
     <Folder Include="2.NaturalWonders\Art\Models\Matterhorn\" />
     <Folder Include="2.NaturalWonders\Art\Models\MountEverest\" />
     <Folder Include="2.NaturalWonders\Art\Models\MountEverest\Model\" />

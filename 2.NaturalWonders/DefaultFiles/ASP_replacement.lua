@@ -350,6 +350,28 @@ function AssignStartingPlots:AttemptToPlaceNaturalWonder(kPlacementInfo, tEligib
 						self.playerCollisionData[iMarianaPlotIndex] = true
 					end
 				end
+			elseif kPlacementInfo.NaturalWonderType == "FEATURE_MAUNA_KEA_A" then
+				for i = 0, DirectionTypes.NUM_DIRECTION_TYPES - 1 do
+					local pMaunaKeaPlot = Map.PlotDirection(x, y, i)
+					
+					if pMaunaKeaPlot:GetFeatureType() == GameInfoTypes.FEATURE_MAUNA_KEA_B 
+					or pMaunaKeaPlot:GetFeatureType() == GameInfoTypes.FEATURE_MAUNA_KEA_C then	
+						local iMaunaKeaX = pMaunaKeaPlot:GetX()
+						local iMaunaKeaY = pMaunaKeaPlot:GetY()
+					
+						self:PlaceStrategicResourceImpact(iMaunaKeaX, iMaunaKeaY, 0)
+						
+						self:PlaceResourceImpact(iMaunaKeaX, iMaunaKeaY, ImpactLayers.LAYER_LUXURY, 0)
+						self:PlaceResourceImpact(iMaunaKeaX, iMaunaKeaY, ImpactLayers.LAYER_BONUS, 0)
+						self:PlaceResourceImpact(iMaunaKeaX, iMaunaKeaY, ImpactLayers.LAYER_FISH, 0)
+						self:PlaceResourceImpact(iMaunaKeaX, iMaunaKeaY, ImpactLayers.LAYER_MARBLE, 0)
+						self:PlaceResourceImpact(iMaunaKeaX, iMaunaKeaY, ImpactLayers.LAYER_IVORY, 0)
+					
+						local iMaunaKeaPlotIndex = GetLuaPlotIndexFromCoordinates(iMaunaKeaX, iMaunaKeaY)
+						
+						self.playerCollisionData[iMaunaKeaPlotIndex] = true
+					end
+				end
 			end
 
 			print("- Placed ".. kPlacementInfo.NaturalWonderType .. " in Plot", x, y)

@@ -111,7 +111,7 @@
 			<LayoutHandler>SNAPSHOT</LayoutHandler>
 			<ResourceType>ART_DEF_FEATURE_RETBA</ResourceType>
 			<Model>Lake_Retba.fxsxml</Model>
-			<TerrainContour>1</TerrainContour>
+			<TerrainContour>0</TerrainContour>
 		</Row>
 		
 		
@@ -196,7 +196,7 @@
 			<LayoutHandler>SNAPSHOT</LayoutHandler>
 			<ResourceType>ART_DEF_FEATURE_EYE_OF_SAHARA_A</ResourceType>
 			<Model>3d_eye_of_the_sahara.fxsxml</Model>
-			<TerrainContour>1</TerrainContour>
+			<TerrainContour>0</TerrainContour>
 		</Row>
 		<Row>
 			<Era>Any</Era>
@@ -331,7 +331,7 @@
 			<LayoutHandler>SNAPSHOT</LayoutHandler>
 			<ResourceType>ART_DEF_FEATURE_AURORA_A</ResourceType>
 			<Model>AURORA_BOREALIS.fxsxml</Model>
-			<TerrainContour>1</TerrainContour>
+			<TerrainContour>0</TerrainContour>
 		</Row>
 		<Row>
 			<Era>Any</Era>
@@ -341,7 +341,7 @@
 			<LayoutHandler>SNAPSHOT</LayoutHandler>
 			<ResourceType>ART_DEF_FEATURE_AURORA_B</ResourceType>
 			<Model>AURORA_BOREALIS.fxsxml</Model>
-			<TerrainContour>1</TerrainContour>
+			<TerrainContour>0</TerrainContour>
 		</Row>
 		<Row>
 			<Era>Any</Era>
@@ -351,7 +351,7 @@
 			<LayoutHandler>SNAPSHOT</LayoutHandler>
 			<ResourceType>ART_DEF_FEATURE_AURORA_C</ResourceType>
 			<Model>AURORA_BOREALIS.fxsxml</Model>
-			<TerrainContour>1</TerrainContour>
+			<TerrainContour>0</TerrainContour>
 		</Row>
 
 
@@ -412,8 +412,8 @@
 			<ImprovementType>ART_DEF_IMPROVEMENT_NONE</ImprovementType>
 			<LayoutHandler>SNAPSHOT</LayoutHandler>
 			<ResourceType>ART_DEF_FEATURE_MARIANA_A</ResourceType>
-			<Model>mariana_trench.fxsxml</Model>
-			<TerrainContour>1</TerrainContour>
+			<Model>mariana_trench.fxsxml</Model> <!--TomatekhTrench.fxsxml Scale: 2.3-->
+			<TerrainContour>0</TerrainContour>
 		</Row>
 		<Row>
 			<Era>Any</Era>
@@ -433,6 +433,67 @@
 			<LayoutHandler>SNAPSHOT</LayoutHandler>
 			<ResourceType>ART_DEF_FEATURE_MARIANA_C</ResourceType>
 			<!-- <Model>AURORA_BOREALIS.fxsxml</Model> --> <!-- Aurora on coast = blank -->
+			<TerrainContour>1</TerrainContour>
+		</Row>
+
+
+
+		<Row>
+			<Era>Any</Era>
+			<State>Any</State>
+			<Scale>1</Scale>
+			<ImprovementType>ART_DEF_IMPROVEMENT_NONE</ImprovementType>
+			<LayoutHandler>SNAPSHOT</LayoutHandler>
+			<ResourceType>ART_DEF_FEATURE_PAMUKKALE</ResourceType>
+			<Model>Jeju_Island.fxsxml</Model>
+			<TerrainContour>1</TerrainContour>
+		</Row>
+
+
+
+		<Row>
+			<Era>Any</Era>
+			<State>Any</State>
+			<Scale>1</Scale>
+			<ImprovementType>ART_DEF_IMPROVEMENT_NONE</ImprovementType>
+			<LayoutHandler>SNAPSHOT</LayoutHandler>
+			<ResourceType>ART_DEF_FEATURE_LENCOIS</ResourceType>
+			<Model>Jeju_Island.fxsxml</Model>
+			<TerrainContour>1</TerrainContour>
+		</Row>
+
+
+
+		<Row>
+			<Era>Any</Era>
+			<State>Any</State>
+			<Scale>1</Scale>
+			<ImprovementType>ART_DEF_IMPROVEMENT_NONE</ImprovementType>
+			<LayoutHandler>SNAPSHOT</LayoutHandler>
+			<ResourceType>ART_DEF_FEATURE_MAUNA_KEA_A</ResourceType>
+			<Model>Jeju_Island.fxsxml</Model>
+			<TerrainContour>0</TerrainContour>
+		</Row>
+		<Row>
+			<Era>Any</Era>
+			<State>Any</State>
+			<Scale>1</Scale>
+			<ImprovementType>ART_DEF_IMPROVEMENT_NONE</ImprovementType>
+			<LayoutHandler>SNAPSHOT</LayoutHandler>
+			<ResourceType>ART_DEF_FEATURE_MAUNA_KEA_B</ResourceType>
+			<!-- <Model>AURORA_BOREALIS.fxsxml</Model> -->
+			<!-- Aurora on coast = blank -->
+			<TerrainContour>1</TerrainContour>
+		</Row>
+		<Row>
+			<Era>Any</Era>
+			<State>Any</State>
+			<Scale>1</Scale>
+			<ImprovementType>ART_DEF_IMPROVEMENT_NONE</ImprovementType>
+			<LayoutHandler>SNAPSHOT</LayoutHandler>
+			<ResourceType>ART_DEF_FEATURE_MAUNA_KEA_C</ResourceType>
+			<!-- <Model>AURORA_BOREALIS.fxsxml</Model> -->
+			<!-- Aurora on coast = blank -->
 			<TerrainContour>1</TerrainContour>
 		</Row>
 	</ArtDefine_Landmarks>
@@ -672,6 +733,40 @@
 			<LandmarkType>Resource</LandmarkType>
 			<FriendlyName>Mariana Trench (S2)</FriendlyName>
 		</Row>
+
+
+
+		<Row>
+			<Type>ART_DEF_FEATURE_PAMUKKALE</Type>
+			<LandmarkType>Resource</LandmarkType>
+			<FriendlyName>Pamukkale</FriendlyName>
+		</Row>
+
+
+
+		<Row>
+			<Type>ART_DEF_FEATURE_LENCOIS</Type>
+			<LandmarkType>Resource</LandmarkType>
+			<FriendlyName>Lençóis Maranhenses</FriendlyName>
+		</Row>
+
+
+
+		<Row>
+			<Type>ART_DEF_FEATURE_MAUNA_KEA_A</Type>
+			<LandmarkType>Resource</LandmarkType>
+			<FriendlyName>Mauna Kea (M)</FriendlyName>
+		</Row>
+		<Row>
+			<Type>ART_DEF_FEATURE_MAUNA_KEA_B</Type>
+			<LandmarkType>Resource</LandmarkType>
+			<FriendlyName>Mauna Kea (S1)</FriendlyName>
+		</Row>
+		<Row>
+			<Type>ART_DEF_FEATURE_MAUNA_KEA_C</Type>
+			<LandmarkType>Resource</LandmarkType>
+			<FriendlyName>Mauna Kea (S2)</FriendlyName>
+		</Row>
 	</ArtDefine_LandmarkTypes>
 
 	<ArtDefine_StrategicView>
@@ -899,6 +994,40 @@
 			<StrategicViewType>ART_DEF_FEATURE_MARIANA_C</StrategicViewType>
 			<TileType>Feature</TileType>
 			<Asset>sv_Mariana_trench.dds</Asset>
+		</Row>
+
+
+
+		<Row>
+			<StrategicViewType>ART_DEF_FEATURE_PAMUKKALE</StrategicViewType>
+			<TileType>Feature</TileType>
+			<Asset>sv_Seongsan_tinbrush_source_dark.dds</Asset>
+		</Row>
+
+
+
+		<Row>
+			<StrategicViewType>ART_DEF_FEATURE_LENCOIS</StrategicViewType>
+			<TileType>Feature</TileType>
+			<Asset>sv_Seongsan_tinbrush_source_dark.dds</Asset>
+		</Row>
+
+
+
+		<Row>
+			<StrategicViewType>ART_DEF_FEATURE_MAUNA_KEA_A</StrategicViewType>
+			<TileType>Feature</TileType>
+			<Asset>sv_Seongsan_tinbrush_source_dark.dds</Asset>
+		</Row>
+		<Row>
+			<StrategicViewType>ART_DEF_FEATURE_MAUNA_KEA_B</StrategicViewType>
+			<TileType>Feature</TileType>
+			<Asset>sv_Seongsan_tinbrush_source_dark.dds</Asset>
+		</Row>
+		<Row>
+			<StrategicViewType>ART_DEF_FEATURE_MAUNA_KEA_C</StrategicViewType>
+			<TileType>Feature</TileType>
+			<Asset>sv_Seongsan_tinbrush_source_dark.dds</Asset>
 		</Row>
 	</ArtDefine_StrategicView>
 	
@@ -1676,7 +1805,7 @@
 
 		<Row>
 			<Type>FEATURE_MARIANA_A</Type>
-			<Description>TXT_KEY_FEATURE_MARIANA_A</Description>
+			<Description>TXT_KEY_FEATURE_MARIANA</Description>
 			<Civilopedia>TXT_KEY_CIV5_FEATURES_MARIANA_TEXT</Civilopedia>
 			<Help>TXT_KEY_CIV5_FEATURES_MARIANA_HELP</Help>
 			<ArtDefineTag>ART_DEF_FEATURE_MARIANA_A</ArtDefineTag>
@@ -1696,7 +1825,7 @@
 		</Row>
 		<Row>
 			<Type>FEATURE_MARIANA_B</Type>
-			<Description>TXT_KEY_FEATURE_MARIANA_B</Description>
+			<Description>TXT_KEY_FEATURE_MARIANA</Description>
 			<Civilopedia>TXT_KEY_CIV5_FEATURES_MARIANA_TEXT</Civilopedia>
 			<Help>TXT_KEY_CIV5_FEATURES_MARIANA_HELP</Help>
 			<ArtDefineTag>ART_DEF_FEATURE_MARIANA_B</ArtDefineTag>
@@ -1716,7 +1845,7 @@
 		</Row>
 		<Row>
 			<Type>FEATURE_MARIANA_C</Type>
-			<Description>TXT_KEY_FEATURE_MARIANA_C</Description>
+			<Description>TXT_KEY_FEATURE_MARIANA</Description>
 			<Civilopedia>TXT_KEY_CIV5_FEATURES_MARIANA_TEXT</Civilopedia>
 			<Help>TXT_KEY_CIV5_FEATURES_MARIANA_HELP</Help>
 			<ArtDefineTag>ART_DEF_FEATURE_MARIANA_C</ArtDefineTag>
@@ -1731,6 +1860,115 @@
 			<Rough>false</Rough>
 			<YieldNotAdditive>true</YieldNotAdditive>
 			<PortraitIndex>14</PortraitIndex>
+			<InBorderHappiness>0</InBorderHappiness>
+			<IconAtlas>NATURAL_WONDERS_ATLAS</IconAtlas>
+		</Row>
+
+
+
+		<Row>
+			<Type>FEATURE_PAMUKKALE</Type>
+			<Description>TXT_KEY_FEATURE_PAMUKKALE</Description>
+			<Civilopedia>TXT_KEY_CIV5_FEATURES_PAMUKKALE_TEXT</Civilopedia>
+			<Help>TXT_KEY_CIV5_FEATURES_PAMUKKALE_HELP</Help>
+			<ArtDefineTag>ART_DEF_FEATURE_PAMUKKALE</ArtDefineTag>
+			<Movement>0</Movement>
+			<SeeThrough>2</SeeThrough>
+			<Impassable>true</Impassable>
+			<InfluenceCost>-3</InfluenceCost>
+			<NaturalWonder>false</NaturalWonder>
+			<PseudoNaturalWonder>true</PseudoNaturalWonder>
+			<NoCity>true</NoCity>
+			<NoImprovement>true</NoImprovement>
+			<Rough>true</Rough>
+			<YieldNotAdditive>true</YieldNotAdditive>
+			<PortraitIndex>18</PortraitIndex>
+			<InBorderHappiness>0</InBorderHappiness>
+			<IconAtlas>NATURAL_WONDERS_ATLAS</IconAtlas>
+		</Row>
+
+
+
+		<Row>
+			<Type>FEATURE_LENCOIS</Type>
+			<Description>TXT_KEY_FEATURE_LENCOIS</Description>
+			<Civilopedia>TXT_KEY_CIV5_FEATURES_LENCOIS_TEXT</Civilopedia>
+			<Help>TXT_KEY_CIV5_FEATURES_LENCOIS_HELP</Help>
+			<ArtDefineTag>ART_DEF_FEATURE_LENCOIS</ArtDefineTag>
+			<Movement>3</Movement>
+			<SeeThrough>1</SeeThrough>
+			<Impassable>false</Impassable>
+			<InfluenceCost>-3</InfluenceCost>
+			<NaturalWonder>false</NaturalWonder>
+			<PseudoNaturalWonder>true</PseudoNaturalWonder>
+			<NoCity>true</NoCity>
+			<NoImprovement>true</NoImprovement>
+			<Rough>true</Rough>
+			<YieldNotAdditive>true</YieldNotAdditive>
+			<PortraitIndex>19</PortraitIndex>
+			<InBorderHappiness>0</InBorderHappiness>
+			<IconAtlas>NATURAL_WONDERS_ATLAS</IconAtlas>
+		</Row>
+
+
+
+		<Row>
+			<Type>FEATURE_MAUNA_KEA_A</Type>
+			<Description>TXT_KEY_FEATURE_MAUNA_KEA_A</Description>
+			<Civilopedia>TXT_KEY_CIV5_FEATURES_MAUNA_KEA_TEXT</Civilopedia>
+			<Help>TXT_KEY_CIV5_FEATURES_MAUNA_KEA_HELP</Help>
+			<ArtDefineTag>ART_DEF_FEATURE_MAUNA_KEA_A</ArtDefineTag>
+			<Movement>0</Movement>
+			<SeeThrough>0</SeeThrough>
+			<Impassable>true</Impassable>
+			<InfluenceCost>-3</InfluenceCost>
+			<NaturalWonder>false</NaturalWonder>
+			<PseudoNaturalWonder>true</PseudoNaturalWonder>
+			<NoCity>true</NoCity>
+			<NoImprovement>true</NoImprovement>
+			<Rough>false</Rough>
+			<YieldNotAdditive>true</YieldNotAdditive>
+			<PortraitIndex>20</PortraitIndex>
+			<InBorderHappiness>0</InBorderHappiness>
+			<IconAtlas>NATURAL_WONDERS_ATLAS</IconAtlas>
+		</Row>
+		<Row>
+			<Type>FEATURE_MAUNA_KEA_B</Type>
+			<Description>TXT_KEY_FEATURE_MAUNA_KEA_B</Description>
+			<Civilopedia>TXT_KEY_CIV5_FEATURES_MAUNA_KEA_TEXT</Civilopedia>
+			<Help>TXT_KEY_CIV5_FEATURES_MAUNA_KEA_HELP</Help>
+			<ArtDefineTag>ART_DEF_FEATURE_MAUNA_KEA_B</ArtDefineTag>
+			<Movement>0</Movement>
+			<SeeThrough>0</SeeThrough>
+			<Impassable>true</Impassable>
+			<InfluenceCost>-3</InfluenceCost>
+			<NaturalWonder>false</NaturalWonder>
+			<PseudoNaturalWonder>true</PseudoNaturalWonder>
+			<NoCity>true</NoCity>
+			<NoImprovement>true</NoImprovement>
+			<Rough>false</Rough>
+			<YieldNotAdditive>true</YieldNotAdditive>
+			<PortraitIndex>20</PortraitIndex>
+			<InBorderHappiness>0</InBorderHappiness>
+			<IconAtlas>NATURAL_WONDERS_ATLAS</IconAtlas>
+		</Row>
+		<Row>
+			<Type>FEATURE_MAUNA_KEA_C</Type>
+			<Description>TXT_KEY_FEATURE_MAUNA_KEA_C</Description>
+			<Civilopedia>TXT_KEY_CIV5_FEATURES_MAUNA_KEA_TEXT</Civilopedia>
+			<Help>TXT_KEY_CIV5_FEATURES_MAUNA_KEA_HELP</Help>
+			<ArtDefineTag>ART_DEF_FEATURE_MAUNA_KEA_C</ArtDefineTag>
+			<Movement>0</Movement>
+			<SeeThrough>0</SeeThrough>
+			<Impassable>true</Impassable>
+			<InfluenceCost>-3</InfluenceCost>
+			<NaturalWonder>false</NaturalWonder>
+			<PseudoNaturalWonder>true</PseudoNaturalWonder>
+			<NoCity>true</NoCity>
+			<NoImprovement>true</NoImprovement>
+			<Rough>false</Rough>
+			<YieldNotAdditive>true</YieldNotAdditive>
+			<PortraitIndex>20</PortraitIndex>
 			<InBorderHappiness>0</InBorderHappiness>
 			<IconAtlas>NATURAL_WONDERS_ATLAS</IconAtlas>
 		</Row>
@@ -1768,7 +2006,7 @@
 		<Row>
 			<FeatureType>FEATURE_CRATER</FeatureType>
 			<YieldType>YIELD_GOLDEN_AGE_POINTS</YieldType>
-			<Yield>3</Yield>
+			<Yield>1</Yield>
 		</Row>
 		
 		
@@ -1776,12 +2014,12 @@
 		<Row>
 			<FeatureType>FEATURE_EL_DORADO</FeatureType>
 			<YieldType>YIELD_GOLD</YieldType>
-			<Yield>4</Yield>
+			<Yield>3</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_EL_DORADO</FeatureType>
 			<YieldType>YIELD_GOLDEN_AGE_POINTS</YieldType>
-			<Yield>2</Yield>
+			<Yield>1</Yield>
 		</Row>
 		
 		
@@ -1789,7 +2027,7 @@
 		<Row>
 			<FeatureType>FEATURE_FOUNTAIN_YOUTH</FeatureType>
 			<YieldType>YIELD_FOOD</YieldType>
-			<Yield>4</Yield>
+			<Yield>2</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_FOUNTAIN_YOUTH</FeatureType>
@@ -1802,12 +2040,12 @@
 		<Row>
 			<FeatureType>FEATURE_FUJI</FeatureType>
 			<YieldType>YIELD_CULTURE</YieldType>
-			<Yield>2</Yield>
+			<Yield>1</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_FUJI</FeatureType>
 			<YieldType>YIELD_FAITH</YieldType>
-			<Yield>2</Yield>
+			<Yield>1</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_FUJI</FeatureType>
@@ -1824,23 +2062,13 @@
 		
 		<Row>
 			<FeatureType>FEATURE_GEYSER</FeatureType>
-			<YieldType>YIELD_FOOD</YieldType>
-			<Yield>2</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_GEYSER</FeatureType>
-			<YieldType>YIELD_GOLD</YieldType>
+			<YieldType>YIELD_CULTURE</YieldType>
 			<Yield>1</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_GEYSER</FeatureType>
-			<YieldType>YIELD_SCIENCE</YieldType>
-			<Yield>2</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_GEYSER</FeatureType>
-			<YieldType>YIELD_TOURISM</YieldType>
-			<Yield>1</Yield>
+			<YieldType>YIELD_FAITH</YieldType>
+			<Yield>3</Yield>
 		</Row>
 		
 		
@@ -1848,12 +2076,12 @@
 		<Row>
 			<FeatureType>FEATURE_GIBRALTAR</FeatureType>
 			<YieldType>YIELD_GOLD</YieldType>
-			<Yield>2</Yield>
+			<Yield>1</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_GIBRALTAR</FeatureType>
 			<YieldType>YIELD_GOLDEN_AGE_POINTS</YieldType>
-			<Yield>3</Yield>
+			<Yield>2</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_GIBRALTAR</FeatureType>
@@ -1871,7 +2099,7 @@
 		<Row>
 			<FeatureType>FEATURE_KILIMANJARO</FeatureType>
 			<YieldType>YIELD_CULTURE</YieldType>
-			<Yield>2</Yield>
+			<Yield>1</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_KILIMANJARO</FeatureType>
@@ -1881,7 +2109,7 @@
 		<Row>
 			<FeatureType>FEATURE_KILIMANJARO</FeatureType>
 			<YieldType>YIELD_TOURISM</YieldType>
-			<Yield>2</Yield>
+			<Yield>1</Yield>
 		</Row>
 		
 		
@@ -1889,12 +2117,12 @@
 		<Row>
 			<FeatureType>FEATURE_LAKE_VICTORIA</FeatureType>
 			<YieldType>YIELD_FOOD</YieldType>
-			<Yield>4</Yield>
+			<Yield>3</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_LAKE_VICTORIA</FeatureType>
 			<YieldType>YIELD_PRODUCTION</YieldType>
-			<Yield>2</Yield>
+			<Yield>1</Yield>
 		</Row>
 
 		
@@ -1907,12 +2135,12 @@
 		<Row>
 			<FeatureType>FEATURE_MESA</FeatureType>
 			<YieldType>YIELD_PRODUCTION</YieldType>
-			<Yield>2</Yield>
+			<Yield>1</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_MESA</FeatureType>
 			<YieldType>YIELD_GREAT_GENERAL_POINTS</YieldType>
-			<Yield>2</Yield>
+			<Yield>1</Yield>
 		</Row>
 		
 		
@@ -1920,17 +2148,12 @@
 		<Row>
 			<FeatureType>FEATURE_MT_KAILASH</FeatureType>
 			<YieldType>YIELD_CULTURE</YieldType>
-			<Yield>2</Yield>
+			<Yield>1</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_MT_KAILASH</FeatureType>
 			<YieldType>YIELD_FAITH</YieldType>
 			<Yield>3</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_MT_KAILASH</FeatureType>
-			<YieldType>YIELD_TOURISM</YieldType>
-			<Yield>1</Yield>
 		</Row>
 		
 		
@@ -1938,7 +2161,7 @@
 		<Row>
 			<FeatureType>FEATURE_MT_SINAI</FeatureType>
 			<YieldType>YIELD_FAITH</YieldType>
-			<Yield>5</Yield>
+			<Yield>3</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_MT_SINAI</FeatureType>
@@ -1956,7 +2179,7 @@
 		<Row>
 			<FeatureType>FEATURE_POTOSI</FeatureType>
 			<YieldType>YIELD_GOLD</YieldType>
-			<Yield>3</Yield>
+			<Yield>1</Yield>
 		</Row>
 		
 		
@@ -1964,7 +2187,7 @@
 		<Row>
 			<FeatureType>FEATURE_NEW_REEF_A</FeatureType>
 			<YieldType>YIELD_FOOD</YieldType>
-			<Yield>1</Yield>
+			<Yield>2</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_NEW_REEF_A</FeatureType>
@@ -1974,7 +2197,7 @@
 		<Row>
 			<FeatureType>FEATURE_NEW_REEF_B</FeatureType>
 			<YieldType>YIELD_FOOD</YieldType>
-			<Yield>1</Yield>
+			<Yield>2</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_NEW_REEF_B</FeatureType>
@@ -1984,7 +2207,7 @@
 		<Row>
 			<FeatureType>FEATURE_NEW_REEF_C</FeatureType>
 			<YieldType>YIELD_FOOD</YieldType>
-			<Yield>1</Yield>
+			<Yield>2</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_NEW_REEF_C</FeatureType>
@@ -2002,7 +2225,7 @@
 		<Row>
 			<FeatureType>FEATURE_SOLOMONS_MINES</FeatureType>
 			<YieldType>YIELD_GOLD</YieldType>
-			<Yield>2</Yield>
+			<Yield>1</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_SOLOMONS_MINES</FeatureType>
@@ -2012,7 +2235,7 @@
 		<Row>
 			<FeatureType>FEATURE_SOLOMONS_MINES</FeatureType>
 			<YieldType>YIELD_GOLDEN_AGE_POINTS</YieldType>
-			<Yield>2</Yield>
+			<Yield>1</Yield>
 		</Row>
 		
 		
@@ -2030,12 +2253,12 @@
 		<Row>
 			<FeatureType>FEATURE_SRI_PADA</FeatureType>
 			<YieldType>YIELD_CULTURE</YieldType>
-			<Yield>2</Yield>
+			<Yield>1</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_SRI_PADA</FeatureType>
 			<YieldType>YIELD_FAITH</YieldType>
-			<Yield>2</Yield>
+			<Yield>1</Yield>
 		</Row>
 		
 
@@ -2048,12 +2271,12 @@
 		<Row>
 			<FeatureType>FEATURE_ULURU</FeatureType>
 			<YieldType>YIELD_CULTURE</YieldType>
-			<Yield>3</Yield>
+			<Yield>2</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_ULURU</FeatureType>
 			<YieldType>YIELD_FAITH</YieldType>
-			<Yield>2</Yield>
+			<Yield>1</Yield>
 		</Row>
 		
 		
@@ -2061,7 +2284,7 @@
 		<Row>
 			<FeatureType>FEATURE_VOLCANO</FeatureType>
 			<YieldType>YIELD_SCIENCE</YieldType>
-			<Yield>3</Yield>
+			<Yield>1</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_VOLCANO</FeatureType>
@@ -2107,12 +2330,7 @@
 		<Row>
 			<FeatureType>FEATURE_CAUSEWAY_A</FeatureType>
 			<YieldType>YIELD_FAITH</YieldType>
-			<Yield>1</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_CAUSEWAY_A</FeatureType>
-			<YieldType>YIELD_TOURISM</YieldType>
-			<Yield>1</Yield>
+			<Yield>2</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_CAUSEWAY_B</FeatureType>
@@ -2122,12 +2340,7 @@
 		<Row>
 			<FeatureType>FEATURE_CAUSEWAY_B</FeatureType>
 			<YieldType>YIELD_FAITH</YieldType>
-			<Yield>1</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_CAUSEWAY_B</FeatureType>
-			<YieldType>YIELD_TOURISM</YieldType>
-			<Yield>1</Yield>
+			<Yield>2</Yield>
 		</Row>
 		
 		
@@ -2135,12 +2348,12 @@
 		<Row>
 			<FeatureType>FEATURE_MT_EVEREST</FeatureType>
 			<YieldType>YIELD_GOLD</YieldType>
-			<Yield>3</Yield>
+			<Yield>2</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_MT_EVEREST</FeatureType>
 			<YieldType>YIELD_TOURISM</YieldType>
-			<Yield>3</Yield>
+			<Yield>2</Yield>
 		</Row>
 
 
@@ -2148,7 +2361,7 @@
 		<Row>
 			<FeatureType>FEATURE_RETBA</FeatureType>
 			<YieldType>YIELD_PRODUCTION</YieldType>
-			<Yield>2</Yield>
+			<Yield>1</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_RETBA</FeatureType>
@@ -2160,11 +2373,6 @@
 			<YieldType>YIELD_CULTURE</YieldType>
 			<Yield>2</Yield>
 		</Row>
-		<Row>
-			<FeatureType>FEATURE_RETBA</FeatureType>
-			<YieldType>YIELD_TOURISM</YieldType>
-			<Yield>1</Yield>
-		</Row>
 
 		
 		
@@ -2218,18 +2426,13 @@
 		
 		<Row>
 			<FeatureType>FEATURE_LUMI_BAY</FeatureType>
-			<YieldType>YIELD_GOLD</YieldType>
+			<YieldType>YIELD_SCIENCE</YieldType>
 			<Yield>2</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_LUMI_BAY</FeatureType>
-			<YieldType>YIELD_SCIENCE</YieldType>
-			<Yield>1</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_LUMI_BAY</FeatureType>
-			<YieldType>YIELD_TOURISM</YieldType>
-			<Yield>3</Yield>
+			<YieldType>YIELD_FAITH</YieldType>
+			<Yield>2</Yield>
 		</Row>
 
 		
@@ -2242,150 +2445,145 @@
 		<Row>
 			<FeatureType>FEATURE_DALLOL</FeatureType>
 			<YieldType>YIELD_SCIENCE</YieldType>
-			<Yield>2</Yield>
+			<Yield>1</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_DALLOL</FeatureType>
 			<YieldType>YIELD_TOURISM</YieldType>
-			<Yield>2</Yield>
+			<Yield>1</Yield>
 		</Row>
 
 		
 		
 		<Row>
 			<FeatureType>FEATURE_MT_PAEKTU</FeatureType>
-			<YieldType>YIELD_FAITH</YieldType>
+			<YieldType>YIELD_PRODUCTION</YieldType>
 			<Yield>1</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_MT_PAEKTU</FeatureType>
+			<YieldType>YIELD_FAITH</YieldType>
+			<Yield>3</Yield>
+		</Row>
+
+		
+		
+		<Row>
+			<FeatureType>FEATURE_EYE_OF_SAHARA_A</FeatureType>
+			<YieldType>YIELD_SCIENCE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_EYE_OF_SAHARA_A</FeatureType>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_EYE_OF_SAHARA_A</FeatureType>
+			<YieldType>YIELD_TOURISM</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_EYE_OF_SAHARA_B</FeatureType>
+			<YieldType>YIELD_SCIENCE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_EYE_OF_SAHARA_B</FeatureType>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_EYE_OF_SAHARA_B</FeatureType>
+			<YieldType>YIELD_TOURISM</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_EYE_OF_SAHARA_C</FeatureType>
+			<YieldType>YIELD_SCIENCE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_EYE_OF_SAHARA_C</FeatureType>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_EYE_OF_SAHARA_C</FeatureType>
+			<YieldType>YIELD_TOURISM</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		
+		
+		
+		<Row>
+			<FeatureType>FEATURE_BLUE_HOLE</FeatureType>
+			<YieldType>YIELD_FOOD</YieldType>
+			<Yield>3</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_BLUE_HOLE</FeatureType>
+			<YieldType>YIELD_SCIENCE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+
+
+
+		<Row>
+			<FeatureType>FEATURE_GALAPAGOS_A</FeatureType>
+			<YieldType>YIELD_FOOD</YieldType>
+			<Yield>2</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_GALAPAGOS_A</FeatureType>
 			<YieldType>YIELD_GOLDEN_AGE_POINTS</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_GALAPAGOS_B</FeatureType>
+			<YieldType>YIELD_FOOD</YieldType>
 			<Yield>2</Yield>
 		</Row>
 		<Row>
-			<FeatureType>FEATURE_MT_PAEKTU</FeatureType>
-			<YieldType>YIELD_GREAT_GENERAL_POINTS</YieldType>
-			<Yield>2</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_MT_PAEKTU</FeatureType>
-			<YieldType>YIELD_GREAT_ADMIRAL_POINTS</YieldType>
+			<FeatureType>FEATURE_GALAPAGOS_B</FeatureType>
+			<YieldType>YIELD_GOLDEN_AGE_POINTS</YieldType>
 			<Yield>1</Yield>
 		</Row>
 
-		
-		
+
+
 		<Row>
-			<FeatureType>FEATURE_EYE_OF_SAHARA_A</FeatureType>
-			<YieldType>YIELD_PRODUCTION</YieldType>
-			<Yield>1</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_EYE_OF_SAHARA_A</FeatureType>
-			<YieldType>YIELD_CULTURE</YieldType>
-			<Yield>1</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_EYE_OF_SAHARA_B</FeatureType>
-			<YieldType>YIELD_PRODUCTION</YieldType>
-			<Yield>1</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_EYE_OF_SAHARA_B</FeatureType>
-			<YieldType>YIELD_CULTURE</YieldType>
-			<Yield>1</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_EYE_OF_SAHARA_C</FeatureType>
-			<YieldType>YIELD_PRODUCTION</YieldType>
-			<Yield>1</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_EYE_OF_SAHARA_C</FeatureType>
-			<YieldType>YIELD_CULTURE</YieldType>
-			<Yield>1</Yield>
-		</Row>
-		
-		
-		
-		<Row>
-			<FeatureType>FEATURE_BLUE_HOLE</FeatureType>
+			<FeatureType>FEATURE_HA_LONG_A</FeatureType>
 			<YieldType>YIELD_FOOD</YieldType>
-			<Yield>3</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_BLUE_HOLE</FeatureType>
-			<YieldType>YIELD_GOLD</YieldType>
 			<Yield>1</Yield>
 		</Row>
 		<Row>
-			<FeatureType>FEATURE_BLUE_HOLE</FeatureType>
+			<FeatureType>FEATURE_HA_LONG_A</FeatureType>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>2</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_HA_LONG_B</FeatureType>
+			<YieldType>YIELD_FOOD</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_HA_LONG_B</FeatureType>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>2</Yield>
+		</Row>
+
+
+
+		<Row>
+			<FeatureType>FEATURE_ZHANGJIAJIE</FeatureType>
 			<YieldType>YIELD_SCIENCE</YieldType>
 			<Yield>1</Yield>
 		</Row>
 		<Row>
-			<FeatureType>FEATURE_BLUE_HOLE</FeatureType>
-			<YieldType>YIELD_TOURISM</YieldType>
-			<Yield>1</Yield>
-		</Row>
-
-
-
-		<Row>
-			<FeatureType>FEATURE_GALAPAGOS_A</FeatureType>
-			<YieldType>YIELD_FOOD</YieldType>
-			<Yield>2</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_GALAPAGOS_A</FeatureType>
-			<YieldType>YIELD_GOLD</YieldType>
-			<Yield>1</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_GALAPAGOS_B</FeatureType>
-			<YieldType>YIELD_FOOD</YieldType>
-			<Yield>2</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_GALAPAGOS_B</FeatureType>
-			<YieldType>YIELD_GOLD</YieldType>
-			<Yield>1</Yield>
-		</Row>
-
-
-
-		<Row>
-			<FeatureType>FEATURE_HA_LONG_A</FeatureType>
-			<YieldType>YIELD_FOOD</YieldType>
-			<Yield>2</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_HA_LONG_A</FeatureType>
-			<YieldType>YIELD_CULTURE</YieldType>
-			<Yield>1</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_HA_LONG_B</FeatureType>
-			<YieldType>YIELD_FOOD</YieldType>
-			<Yield>2</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_HA_LONG_B</FeatureType>
-			<YieldType>YIELD_CULTURE</YieldType>
-			<Yield>1</Yield>
-		</Row>
-
-
-
-		<Row>
 			<FeatureType>FEATURE_ZHANGJIAJIE</FeatureType>
 			<YieldType>YIELD_CULTURE</YieldType>
-			<Yield>4</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_ZHANGJIAJIE</FeatureType>
-			<YieldType>YIELD_TOURISM</YieldType>
-			<Yield>2</Yield>
+			<Yield>3</Yield>
 		</Row>
 
 
@@ -2393,6 +2591,11 @@
 		<Row>
 			<FeatureType>FEATURE_AURORA_A</FeatureType>
 			<YieldType>YIELD_SCIENCE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_AURORA_A</FeatureType>
+			<YieldType>YIELD_FAITH</YieldType>
 			<Yield>1</Yield>
 		</Row>
 		<Row>
@@ -2407,12 +2610,22 @@
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_AURORA_B</FeatureType>
+			<YieldType>YIELD_FAITH</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_AURORA_B</FeatureType>
 			<YieldType>YIELD_GOLDEN_AGE_POINTS</YieldType>
 			<Yield>1</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_AURORA_C</FeatureType>
 			<YieldType>YIELD_SCIENCE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_AURORA_C</FeatureType>
+			<YieldType>YIELD_FAITH</YieldType>
 			<Yield>1</Yield>
 		</Row>
 		<Row>
@@ -2426,18 +2639,18 @@
 		<Row>
 			<FeatureType>FEATURE_ARCH</FeatureType>
 			<YieldType>YIELD_GOLD</YieldType>
-			<Yield>3</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_ARCH</FeatureType>
-			<YieldType>YIELD_SCIENCE</YieldType>
-			<Yield>1</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_ARCH</FeatureType>
-			<YieldType>YIELD_FAITH</YieldType>
 			<Yield>2</Yield>
 		</Row>
+		<Row>
+			<FeatureType>FEATURE_ARCH</FeatureType>
+			<YieldType>YIELD_SCIENCE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_ARCH</FeatureType>
+			<YieldType>YIELD_FAITH</YieldType>
+			<Yield>1</Yield>
+		</Row>
 
 
 
@@ -2476,12 +2689,7 @@
 
 		<Row>
 			<FeatureType>FEATURE_JEJU_DO</FeatureType>
-			<YieldType>YIELD_FOOD</YieldType>
-			<Yield>3</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_JEJU_DO</FeatureType>
-			<YieldType>YIELD_GOLD</YieldType>
+			<YieldType>YIELD_SCIENCE</YieldType>
 			<Yield>1</Yield>
 		</Row>
 		<Row>
@@ -2492,7 +2700,7 @@
 		<Row>
 			<FeatureType>FEATURE_JEJU_DO</FeatureType>
 			<YieldType>YIELD_FAITH</YieldType>
-			<Yield>1</Yield>
+			<Yield>2</Yield>
 		</Row>
 
 
@@ -2504,12 +2712,7 @@
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_MARIANA_A</FeatureType>
-			<YieldType>YIELD_PRODUCTION</YieldType>
-			<Yield>1</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_MARIANA_A</FeatureType>
-			<YieldType>YIELD_SCIENCE</YieldType>
+			<YieldType>YIELD_TOURISM</YieldType>
 			<Yield>1</Yield>
 		</Row>
 		<Row>
@@ -2524,12 +2727,7 @@
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_MARIANA_B</FeatureType>
-			<YieldType>YIELD_PRODUCTION</YieldType>
-			<Yield>1</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_MARIANA_B</FeatureType>
-			<YieldType>YIELD_SCIENCE</YieldType>
+			<YieldType>YIELD_TOURISM</YieldType>
 			<Yield>1</Yield>
 		</Row>
 		<Row>
@@ -2544,17 +2742,96 @@
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_MARIANA_C</FeatureType>
-			<YieldType>YIELD_PRODUCTION</YieldType>
-			<Yield>1</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_MARIANA_C</FeatureType>
-			<YieldType>YIELD_SCIENCE</YieldType>
+			<YieldType>YIELD_TOURISM</YieldType>
 			<Yield>1</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_MARIANA_C</FeatureType>
 			<YieldType>YIELD_GREAT_ADMIRAL_POINTS</YieldType>
+			<Yield>1</Yield>
+		</Row>
+
+
+
+		<Row>
+			<FeatureType>FEATURE_PAMUKKALE</FeatureType>
+			<YieldType>YIELD_GOLD</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_PAMUKKALE</FeatureType>
+			<YieldType>YIELD_SCIENCE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_PAMUKKALE</FeatureType>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>2</Yield>
+		</Row>
+
+
+
+		<Row>
+			<FeatureType>FEATURE_LENCOIS</FeatureType>
+			<YieldType>YIELD_FOOD</YieldType>
+			<Yield>2</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_LENCOIS</FeatureType>
+			<YieldType>YIELD_SCIENCE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_LENCOIS</FeatureType>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+
+
+
+		<Row>
+			<FeatureType>FEATURE_MAUNA_KEA_A</FeatureType>
+			<YieldType>YIELD_PRODUCTION</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_MAUNA_KEA_A</FeatureType>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_MAUNA_KEA_A</FeatureType>
+			<YieldType>YIELD_FAITH</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_MAUNA_KEA_B</FeatureType>
+			<YieldType>YIELD_PRODUCTION</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_MAUNA_KEA_B</FeatureType>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_MAUNA_KEA_B</FeatureType>
+			<YieldType>YIELD_FAITH</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_MAUNA_KEA_C</FeatureType>
+			<YieldType>YIELD_PRODUCTION</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_MAUNA_KEA_C</FeatureType>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_MAUNA_KEA_C</FeatureType>
+			<YieldType>YIELD_FAITH</YieldType>
 			<Yield>1</Yield>
 		</Row>
 	</Feature_YieldChanges>
@@ -2603,7 +2880,7 @@
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_EL_DORADO</FeatureType>
-			<YieldType>YIELD_GOLDEN_AGE_POINTS</YieldType>
+			<YieldType>YIELD_FAITH</YieldType>
 			<Yield>1</Yield>
 		</Row>
 
@@ -2637,12 +2914,12 @@
 		
 		<Row>
 			<FeatureType>FEATURE_GEYSER</FeatureType>
-			<YieldType>YIELD_FOOD</YieldType>
+			<YieldType>YIELD_SCIENCE</YieldType>
 			<Yield>1</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_GEYSER</FeatureType>
-			<YieldType>YIELD_GOLD</YieldType>
+			<YieldType>YIELD_CULTURE</YieldType>
 			<Yield>1</Yield>
 		</Row>
 		<Row>
@@ -2712,13 +2989,13 @@
 		
 		<Row>
 			<FeatureType>FEATURE_MT_KAILASH</FeatureType>
-			<YieldType>YIELD_FAITH</YieldType>
-			<Yield>2</Yield>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>1</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_MT_KAILASH</FeatureType>
-			<YieldType>YIELD_TOURISM</YieldType>
-			<Yield>1</Yield>
+			<YieldType>YIELD_FAITH</YieldType>
+			<Yield>2</Yield>
 		</Row>
 		
 		
@@ -2854,17 +3131,17 @@
 		
 		<Row>
 			<FeatureType>FEATURE_CAUSEWAY_A</FeatureType>
-			<YieldType>YIELD_FAITH</YieldType>
-			<Yield>1</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_CAUSEWAY_A</FeatureType>
-			<YieldType>YIELD_TOURISM</YieldType>
+			<YieldType>YIELD_SCIENCE</YieldType>
 			<Yield>1</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_CAUSEWAY_B</FeatureType>
-			<YieldType>YIELD_SCIENCE</YieldType>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_CAUSEWAY_B</FeatureType>
+			<YieldType>YIELD_FAITH</YieldType>
 			<Yield>1</Yield>
 		</Row>
 
@@ -2886,12 +3163,12 @@
 		<Row>
 			<FeatureType>FEATURE_RETBA</FeatureType>
 			<YieldType>YIELD_PRODUCTION</YieldType>
-			<Yield>1</Yield>
+			<Yield>2</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_RETBA</FeatureType>
 			<YieldType>YIELD_TOURISM</YieldType>
-			<Yield>2</Yield>
+			<Yield>1</Yield>
 		</Row>
 
 		
@@ -2916,13 +3193,13 @@
 		
 		<Row>
 			<FeatureType>FEATURE_LUMI_BAY</FeatureType>
-			<YieldType>YIELD_GOLD</YieldType>
-			<Yield>1</Yield>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>2</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_LUMI_BAY</FeatureType>
 			<YieldType>YIELD_TOURISM</YieldType>
-			<Yield>2</Yield>
+			<Yield>1</Yield>
 		</Row>
 
 		
@@ -2942,6 +3219,11 @@
 		
 		<Row>
 			<FeatureType>FEATURE_MT_PAEKTU</FeatureType>
+			<YieldType>YIELD_PRODUCTION</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_MT_PAEKTU</FeatureType>
 			<YieldType>YIELD_GOLDEN_AGE_POINTS</YieldType>
 			<Yield>1</Yield>
 		</Row>
@@ -2950,27 +3232,22 @@
 			<YieldType>YIELD_GREAT_GENERAL_POINTS</YieldType>
 			<Yield>1</Yield>
 		</Row>
-		<Row>
-			<FeatureType>FEATURE_MT_PAEKTU</FeatureType>
-			<YieldType>YIELD_GREAT_ADMIRAL_POINTS</YieldType>
-			<Yield>1</Yield>
-		</Row>
 
 		
 		
 		<Row>
 			<FeatureType>FEATURE_EYE_OF_SAHARA_A</FeatureType>
-			<YieldType>YIELD_SCIENCE</YieldType>
+			<YieldType>YIELD_GOLD</YieldType>
 			<Yield>1</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_EYE_OF_SAHARA_B</FeatureType>
-			<YieldType>YIELD_SCIENCE</YieldType>
+			<YieldType>YIELD_GOLD</YieldType>
 			<Yield>1</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_EYE_OF_SAHARA_C</FeatureType>
-			<YieldType>YIELD_SCIENCE</YieldType>
+			<YieldType>YIELD_GOLD</YieldType>
 			<Yield>1</Yield>
 		</Row>
 		
@@ -3001,12 +3278,12 @@
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_GALAPAGOS_A</FeatureType>
-			<YieldType>YIELD_GOLDEN_AGE_POINTS</YieldType>
+			<YieldType>YIELD_SCIENCE</YieldType>
 			<Yield>1</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_GALAPAGOS_B</FeatureType>
-			<YieldType>YIELD_GOLDEN_AGE_POINTS</YieldType>
+			<YieldType>YIELD_FOOD</YieldType>
 			<Yield>1</Yield>
 		</Row>
 
@@ -3019,12 +3296,12 @@
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_HA_LONG_A</FeatureType>
-			<YieldType>YIELD_TOURISM</YieldType>
+			<YieldType>YIELD_GREAT_ADMIRAL_POINTS</YieldType>
 			<Yield>1</Yield>
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_HA_LONG_B</FeatureType>
-			<YieldType>YIELD_GREAT_ADMIRAL_POINTS</YieldType>
+			<YieldType>YIELD_FOOD</YieldType>
 			<Yield>1</Yield>
 		</Row>
 
@@ -3081,7 +3358,7 @@
 
 		<Row>
 			<FeatureType>FEATURE_DANXIA_A</FeatureType>
-			<YieldType>YIELD_FAITH</YieldType>
+			<YieldType>YIELD_GOLD</YieldType>
 			<Yield>1</Yield>
 		</Row>
 		<Row>
@@ -3091,20 +3368,20 @@
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_DANXIA_B</FeatureType>
+			<YieldType>YIELD_FAITH</YieldType>
+			<Yield>1</Yield>
+		</Row>
+
+
+
+		<Row>
+			<FeatureType>FEATURE_JEJU_DO</FeatureType>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_JEJU_DO</FeatureType>
 			<YieldType>YIELD_TOURISM</YieldType>
-			<Yield>1</Yield>
-		</Row>
-
-
-
-		<Row>
-			<FeatureType>FEATURE_JEJU_DO</FeatureType>
-			<YieldType>YIELD_GOLD</YieldType>
-			<Yield>1</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_JEJU_DO</FeatureType>
-			<YieldType>YIELD_SCIENCE</YieldType>
 			<Yield>1</Yield>
 		</Row>
 		<Row>
@@ -3117,17 +3394,7 @@
 
 		<Row>
 			<FeatureType>FEATURE_MARIANA_A</FeatureType>
-			<YieldType>YIELD_FOOD</YieldType>
-			<Yield>1</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_MARIANA_A</FeatureType>
 			<YieldType>YIELD_SCIENCE</YieldType>
-			<Yield>1</Yield>
-		</Row>
-		<Row>
-			<FeatureType>FEATURE_MARIANA_B</FeatureType>
-			<YieldType>YIELD_FOOD</YieldType>
 			<Yield>1</Yield>
 		</Row>
 		<Row>
@@ -3137,12 +3404,56 @@
 		</Row>
 		<Row>
 			<FeatureType>FEATURE_MARIANA_C</FeatureType>
-			<YieldType>YIELD_FOOD</YieldType>
+			<YieldType>YIELD_SCIENCE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+
+
+
+		<Row>
+			<FeatureType>FEATURE_PAMUKKALE</FeatureType>
+			<YieldType>YIELD_GOLD</YieldType>
+			<Yield>2</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_PAMUKKALE</FeatureType>
+			<YieldType>YIELD_TOURISM</YieldType>
+			<Yield>1</Yield>
+		</Row>
+
+
+
+		<Row>
+			<FeatureType>FEATURE_LENCOIS</FeatureType>
+			<YieldType>YIELD_SCIENCE</YieldType>
 			<Yield>1</Yield>
 		</Row>
 		<Row>
-			<FeatureType>FEATURE_MARIANA_C</FeatureType>
+			<FeatureType>FEATURE_LENCOIS</FeatureType>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_LENCOIS</FeatureType>
+			<YieldType>YIELD_TOURISM</YieldType>
+			<Yield>1</Yield>
+		</Row>
+
+
+
+		<Row>
+			<FeatureType>FEATURE_MAUNA_KEA_A</FeatureType>
 			<YieldType>YIELD_SCIENCE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_MAUNA_KEA_B</FeatureType>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<FeatureType>FEATURE_MAUNA_KEA_C</FeatureType>
+			<YieldType>YIELD_TOURISM</YieldType>
 			<Yield>1</Yield>
 		</Row>
 	</Feature_EraYieldChanges>
@@ -3462,28 +3773,7 @@
 		<Row>
 			<PlotType>PLOT_OCEAN</PlotType>
 			<FeatureType>FEATURE_JEJU_DO</FeatureType>
-			<YieldType>YIELD_CULTURE</YieldType>
-			<Yield>1</Yield>
-			<IgnoreNaturalWonderPlots>false</IgnoreNaturalWonderPlots>
-		</Row>
-		<Row>
-			<PlotType>PLOT_LAND</PlotType>
-			<FeatureType>FEATURE_JEJU_DO</FeatureType>
-			<YieldType>YIELD_CULTURE</YieldType>
-			<Yield>1</Yield>
-			<IgnoreNaturalWonderPlots>false</IgnoreNaturalWonderPlots>
-		</Row>
-		<Row>
-			<PlotType>PLOT_HILLS</PlotType>
-			<FeatureType>FEATURE_JEJU_DO</FeatureType>
-			<YieldType>YIELD_CULTURE</YieldType>
-			<Yield>1</Yield>
-			<IgnoreNaturalWonderPlots>false</IgnoreNaturalWonderPlots>
-		</Row>
-		<Row>
-			<PlotType>PLOT_MOUNTAIN</PlotType>
-			<FeatureType>FEATURE_JEJU_DO</FeatureType>
-			<YieldType>YIELD_CULTURE</YieldType>
+			<YieldType>YIELD_FOOD</YieldType>
 			<Yield>1</Yield>
 			<IgnoreNaturalWonderPlots>false</IgnoreNaturalWonderPlots>
 		</Row>
@@ -3541,36 +3831,46 @@
 		</Row>
 	</BuildFeatures>
 
-	<Builds>
-		<Row>
-			<Type>BUILD_OFFSHORE_PLATFORM_GBH</Type>
-			<PrereqTech>TECH_REFRIGERATION</PrereqTech>
-			<ImprovementType>IMPROVEMENT_OFFSHORE_PLATFORM_GBH</ImprovementType>
-			<Description>TXT_KEY_BUILD_OFFSHORE_PLATFORM</Description>
-			<Help>TXT_KEY_BUILD_CONSUMED_HELP</Help>
-			<Kill>1</Kill>
-			<Water>true</Water>
-			<EntityEvent>ENTITY_EVENT_BUILD</EntityEvent>
-			<HotKey>KB_O</HotKey>
-			<OrderPriority>98</OrderPriority>
-			<IconIndex>34</IconIndex>
-			<IconAtlas>UNIT_ACTION_ATLAS</IconAtlas>
-		</Row>
-		
+	<Builds>		
 		<Row>
 			<Type>BUILD_FISHING_BOATS_GBH</Type>
 			<PrereqTech>TECH_SAILING</PrereqTech>
 			<ImprovementType>IMPROVEMENT_FISHING_BOATS_GBH</ImprovementType>
 			<Description>TXT_KEY_BUILD_FISHING_BOATS</Description>
 			<Help>TXT_KEY_BUILD_CONSUMED_HELP</Help>
-			<Kill>1</Kill>
+			<Recommendation>TXT_KEY_BUILD_FISHING_BOAT_REC</Recommendation>
+			<Kill>0</Kill>
+			<Time>400</Time>
 			<Water>true</Water>
-			<EntityEvent>ENTITY_EVENT_BUILD</EntityEvent>
-			<HotKey>KB_F</HotKey>
-			<OrderPriority>98</OrderPriority>
+			<CanBeEmbarked>true</CanBeEmbarked>
 			<HotKeyPriority>1</HotKeyPriority>
 			<IconIndex>35</IconIndex>
 			<IconAtlas>UNIT_ACTION_ATLAS</IconAtlas>
+			<ShowInPedia>false</ShowInPedia>
+			<ShowInTechTree>false</ShowInTechTree>
+			<EntityEvent>ENTITY_EVENT_BUILD</EntityEvent>
+			<HotKey>KB_F</HotKey>
+			<OrderPriority>98</OrderPriority>
+		</Row>
+
+		<Row>
+			<Type>BUILD_OFFSHORE_PLATFORM_GBH</Type>
+			<PrereqTech>TECH_REFRIGERATION</PrereqTech>
+			<ImprovementType>IMPROVEMENT_OFFSHORE_PLATFORM_GBH</ImprovementType>
+			<Description>TXT_KEY_BUILD_OFFSHORE_PLATFORM</Description>
+			<Help>TXT_KEY_BUILD_CONSUMED_HELP</Help>
+			<Recommendation>TXT_KEY_BUILD_OFFSHORE_PLATFORMS_REC</Recommendation>
+			<Kill>0</Kill>
+			<Time>800</Time>
+			<Water>true</Water>
+			<CanBeEmbarked>true</CanBeEmbarked>
+			<IconIndex>34</IconIndex>
+			<IconAtlas>UNIT_ACTION_ATLAS</IconAtlas>
+			<ShowInPedia>false</ShowInPedia>
+			<ShowInTechTree>false</ShowInTechTree>
+			<EntityEvent>ENTITY_EVENT_BUILD</EntityEvent>
+			<HotKey>KB_O</HotKey>
+			<OrderPriority>98</OrderPriority>
 		</Row>
 	</Builds>
 
@@ -3581,6 +3881,14 @@
 		</Row>
 		<Row>
 			<UnitType>UNIT_WORKBOAT</UnitType>
+			<BuildType>BUILD_OFFSHORE_PLATFORM_GBH</BuildType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_WORKER</UnitType>
+			<BuildType>BUILD_FISHING_BOATS_GBH</BuildType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_WORKER</UnitType>
 			<BuildType>BUILD_OFFSHORE_PLATFORM_GBH</BuildType>
 		</Row>
 	</Unit_Builds>
@@ -4742,6 +5050,114 @@
 		<Row>
 			<BeliefType>BELIEF_ANIMISM</BeliefType>
 			<FeatureType>FEATURE_MARIANA_C</FeatureType>
+			<YieldType>YIELD_FOOD</YieldType>
+			<Yield>1</Yield>
+		</Row>
+
+
+		<Row>
+			<BeliefType>BELIEF_ONE_WITH_NATURE</BeliefType>
+			<FeatureType>FEATURE_PAMUKKALE</FeatureType>
+			<YieldType>YIELD_FAITH</YieldType>
+			<Yield>3</Yield>
+		</Row>
+		<Row>
+			<BeliefType>BELIEF_ONE_WITH_NATURE</BeliefType>
+			<FeatureType>FEATURE_PAMUKKALE</FeatureType>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>3</Yield>
+		</Row>
+		<Row>
+			<BeliefType>BELIEF_ANIMISM</BeliefType>
+			<FeatureType>FEATURE_PAMUKKALE</FeatureType>
+			<YieldType>YIELD_FOOD</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<BeliefType>BELIEF_ANIMISM</BeliefType>
+			<FeatureType>FEATURE_PAMUKKALE</FeatureType>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+
+
+		<Row>
+			<BeliefType>BELIEF_ONE_WITH_NATURE</BeliefType>
+			<FeatureType>FEATURE_LENCOIS</FeatureType>
+			<YieldType>YIELD_FAITH</YieldType>
+			<Yield>3</Yield>
+		</Row>
+		<Row>
+			<BeliefType>BELIEF_ONE_WITH_NATURE</BeliefType>
+			<FeatureType>FEATURE_LENCOIS</FeatureType>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>3</Yield>
+		</Row>
+		<Row>
+			<BeliefType>BELIEF_ANIMISM</BeliefType>
+			<FeatureType>FEATURE_LENCOIS</FeatureType>
+			<YieldType>YIELD_FOOD</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<BeliefType>BELIEF_ANIMISM</BeliefType>
+			<FeatureType>FEATURE_LENCOIS</FeatureType>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+
+
+		<Row>
+			<BeliefType>BELIEF_ONE_WITH_NATURE</BeliefType>
+			<FeatureType>FEATURE_MAUNA_KEA_A</FeatureType>
+			<YieldType>YIELD_FAITH</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<BeliefType>BELIEF_ONE_WITH_NATURE</BeliefType>
+			<FeatureType>FEATURE_MAUNA_KEA_A</FeatureType>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<BeliefType>BELIEF_ANIMISM</BeliefType>
+			<FeatureType>FEATURE_MAUNA_KEA_A</FeatureType>
+			<YieldType>YIELD_FOOD</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<BeliefType>BELIEF_ONE_WITH_NATURE</BeliefType>
+			<FeatureType>FEATURE_MAUNA_KEA_B</FeatureType>
+			<YieldType>YIELD_FAITH</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<BeliefType>BELIEF_ONE_WITH_NATURE</BeliefType>
+			<FeatureType>FEATURE_MAUNA_KEA_B</FeatureType>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<BeliefType>BELIEF_ANIMISM</BeliefType>
+			<FeatureType>FEATURE_MAUNA_KEA_B</FeatureType>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<BeliefType>BELIEF_ONE_WITH_NATURE</BeliefType>
+			<FeatureType>FEATURE_MAUNA_KEA_C</FeatureType>
+			<YieldType>YIELD_FAITH</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<BeliefType>BELIEF_ONE_WITH_NATURE</BeliefType>
+			<FeatureType>FEATURE_MAUNA_KEA_C</FeatureType>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<BeliefType>BELIEF_ANIMISM</BeliefType>
+			<FeatureType>FEATURE_MAUNA_KEA_C</FeatureType>
 			<YieldType>YIELD_FOOD</YieldType>
 			<Yield>1</Yield>
 		</Row>

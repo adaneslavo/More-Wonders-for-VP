@@ -763,7 +763,7 @@ UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICO
 ----------------------------------------------------
 -- Alamut Fortress
 INSERT INTO Language_en_US (Tag, Text) 
-VALUES ('TXT_KEY_BUILDING_ALAMUT_FORTRESS_HELP_CUT', 'There are numerous legends about [COLOR_YIELD_FOOD]Alamut Fortress[ENDCOLOR] and its residents (+3[ICON_CULTURE]). Built as a stronghold (+3[ICON_STRENGTH]), it is believed to be a home of an "Old Man in the Mountain" (+3[ICON_PEACE]), or a place where mysterious "assasins" come from (100[ICON_PEACE]/completed [ICON_SPY] Mission). Invite some noble guests to your new court (+1[ICON_DIPLOMAT]) to update your knowledge about new technologies (+3[ICON_RESEARCH]) and recent political situation around your borders (100[ICON_SPY_POINT]).');
+VALUES ('TXT_KEY_BUILDING_ALAMUT_FORTRESS_HELP_CUT', 'There are numerous legends about [COLOR_YIELD_FOOD]Alamut Fortress[ENDCOLOR] and its residents (+3[ICON_CULTURE]). Built as a stronghold (+3[ICON_STRENGTH]), it is believed to be a home of an "Old Man in the Mountain" (+3[ICON_PEACE]), or a place where mysterious "assasins" come from (200[ICON_PEACE]/completed [ICON_SPY] Mission). Invite some noble guests to your new court (+1[ICON_DIPLOMAT]) to update your knowledge about new technologies (+3[ICON_RESEARCH]) and recent political situation around your borders (100[ICON_SPY_POINT]).');
 				
 UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Plot: [COLOR_CYAN]Hill[ENDCOLOR][NEWLINE][ICON_BULLET]Terrain: [COLOR_CYAN]Mountain (range 2)[ENDCOLOR]'||IFNULL(Text, '') WHERE Tag ='TXT_KEY_BUILDING_ALAMUT_FORTRESS_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=2);
 UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Terrain: [COLOR_CYAN]Mountain (range 2)[ENDCOLOR]'||IFNULL(Text, '') WHERE Tag ='TXT_KEY_BUILDING_ALAMUT_FORTRESS_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=1);
@@ -872,7 +872,7 @@ VALUES		('TXT_KEY_BUILDING_HARMANDIR',			'Harmandir Sahib'),
 			('TXT_KEY_BUILDING_HARMANDIR_HELP',		'');
 
 INSERT INTO Language_en_US (Tag, Text) 
-VALUES ('TXT_KEY_BUILDING_HARMANDIR_HELP_CUT', 'Four open doors to [COLOR_YIELD_FOOD]Harmandir Sahib[ENDCOLOR] welcome everyone, no matter what race they are or religion they follow (-2[ICON_HAPPINESS_3][ICON_HAPPINESS_3] Religious Unrest). Each visitor will be well fed (+1[ICON_FOOD]/all [COLOR_YIELD_FOOD]Buildings yielding [ICON_PEACE][ENDCOLOR]) and treated properly if wounded (10 HP Heal/[COLOR_YIELD_GOLD]Land Garrison[ENDCOLOR]). Sikhs'' religion is a peaceful faith (+2[ICON_PEACE]), so please, visit this astonishing [COLOR_YIELD_FOOD]Gurdwara[ENDCOLOR], to convert yourself, and maybe even change someone else''s point of view.');
+VALUES ('TXT_KEY_BUILDING_HARMANDIR_HELP_CUT', 'Four open doors to [COLOR_YIELD_FOOD]Harmandir Sahib[ENDCOLOR] welcome everyone, no matter what race they are or religion they follow (-2[ICON_HAPPINESS_3][ICON_HAPPINESS_3] Religious Unrest). Each visitor will be well fed (+1[ICON_FOOD]/some [COLOR_YIELD_FOOD]Buildings yielding [ICON_PEACE][ENDCOLOR]) and treated properly if wounded (10 HP Heal/[COLOR_YIELD_GOLD]Land Garrison[ENDCOLOR]). Sikhs'' religion is a peaceful faith (+2[ICON_PEACE]), so please, visit this astonishing [COLOR_YIELD_FOOD]Gurdwara[ENDCOLOR], to convert yourself, and maybe even change someone else''s point of view.');
 				
 UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Special: [COLOR_YIELD_PRODUCTION]Holy City[ENDCOLOR]'||Text WHERE Tag ='TXT_KEY_BUILDING_HARMANDIR_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=2);	
 UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Special: [COLOR_YIELD_PRODUCTION]Holy City[ENDCOLOR]'||Text WHERE Tag ='TXT_KEY_BUILDING_HARMANDIR_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=1);	
@@ -1055,14 +1055,14 @@ UPDATE Language_en_US SET Text = REPLACE(Text, 'Feature: ', 'Feature: [COLOR_CYA
 ----------------------------------------------------
 -- Port Royal
 INSERT INTO Language_en_US (Tag, Text) 
-VALUES ('TXT_KEY_BUILDING_PORT_ROYAL_HELP_CUT', 'There is no greater or more prosperous [COLOR_YIELD_FOOD]Harbor[ENDCOLOR] ([COLOR_YIELD_FOOD]free[ENDCOLOR]) on these waters than a [COLOR_YIELD_FOOD]Port Royal[ENDCOLOR]. This beautiful and fortified town focuses its economy on navy (+2[ICON_GREAT_ADMIRAL]), but... on the other hand it is a main haven of bloody pirates ([COLOR_WATER_TEXT]Piracy[ENDCOLOR]/[COLOR_YIELD_GOLD]Melee Naval[ENDCOLOR]). It is true they are very nasty people, but they can be used to attack your enemies or to gather some intel about current situation in the region (150[ICON_GOLD], 150[ICON_CULTURE]/completed [ICON_SPY] Mission; 100[ICON_SPY_POINT])');
+VALUES ('TXT_KEY_BUILDING_PORT_ROYAL_HELP_CUT', 'There is no greater or more prosperous [COLOR_YIELD_FOOD]Harbor[ENDCOLOR] ([COLOR_YIELD_FOOD]free[ENDCOLOR]) on these waters than a [COLOR_YIELD_FOOD]Port Royal[ENDCOLOR]. This beautiful and fortified town focuses its economy on navy (+2[ICON_GREAT_ADMIRAL]), but... on the other hand it is a main haven of bloody pirates ([COLOR_WATER_TEXT]Piracy[ENDCOLOR]/[COLOR_YIELD_GOLD]Melee Naval[ENDCOLOR]). It is true they are very nasty people, but they can be used to attack your enemies or to gather some intel about current situation in the region (250[ICON_GOLD], 250[ICON_CULTURE]/completed [ICON_SPY] Mission; 100[ICON_SPY_POINT])');
 				
 UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Terrain: [COLOR_CYAN]Coast[ENDCOLOR][NEWLINE][ICON_BULLET]Feature: [COLOR_CYAN]Marsh[ENDCOLOR]'||IFNULL(Text, '') WHERE Tag ='TXT_KEY_BUILDING_PORT_ROYAL_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=2);
 UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Terrain: [COLOR_CYAN]Coast[ENDCOLOR]'||IFNULL(Text, '') WHERE Tag ='TXT_KEY_BUILDING_PORT_ROYAL_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=1);
 ----------------------------------------------------
 -- Red Fort
 INSERT INTO Language_en_US (Tag, Text) 
-VALUES ('TXT_KEY_WONDER_RED_FORT_HELP_CUT', '[COLOR_YIELD_FOOD]Red Fort[ENDCOLOR] hides a very well equipped [COLOR_YIELD_FOOD]Arsenal[ENDCOLOR] ([COLOR_YIELD_FOOD]free[ENDCOLOR]) which should definitely increase your safety. Constructed by skilled engineers ([COLOR_YIELD_GOLD]free [ICON_GREAT_ENGINEER][ENDCOLOR]) supported by a group of engaged scientists (+1[ICON_GREAT_SCIENTIST]), it significantly increases offensive (City: +10%[ICON_RANGE_STRENGTH], +1[ICON_SWAP]) and defensive (+6[ICON_STRENGTH]; +100 HP) capabilities of the city and allows for better management of your army forces (+5% of [ICON_CITIZEN][ICON_CITIZEN] into [ICON_SILVER_FIST]).');
+VALUES ('TXT_KEY_WONDER_RED_FORT_HELP_CUT', '[COLOR_YIELD_FOOD]Red Fort[ENDCOLOR] hides a very well equipped [COLOR_YIELD_FOOD]Arsenal[ENDCOLOR] ([COLOR_YIELD_FOOD]free[ENDCOLOR]) which should definitely increase your safety. Constructed by skilled engineers ([COLOR_YIELD_GOLD]free [ICON_GREAT_ENGINEER][ENDCOLOR]) supported by a group of engaged scientists (+1[ICON_GREAT_SCIENTIST]), it significantly increases offensive (City: +10%[ICON_RANGE_STRENGTH], +1[ICON_SWAP]) and defensive (+6[ICON_STRENGTH]; +100 HP) capabilities of the city and allows for better management of your army forces (+5 [ICON_SILVER_FIST]).');
 
 UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Special: [COLOR_MAGENTA]Fealty Finisher[ENDCOLOR][NEWLINE][ICON_BULLET]Terrain: [COLOR_NEGATIVE_TEXT]Coast[ENDCOLOR][NEWLINE][ICON_BULLET]Feature: [COLOR_CYAN]River[ENDCOLOR]'||IFNULL(Text, '') WHERE Tag ='TXT_KEY_WONDER_RED_FORT_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=2);				
 UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Special: [COLOR_MAGENTA]Fealty Finisher[ENDCOLOR][NEWLINE][ICON_BULLET]Feature: [COLOR_CYAN]River[ENDCOLOR]'||IFNULL(Text, '') WHERE Tag ='TXT_KEY_WONDER_RED_FORT_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=1);
@@ -1469,18 +1469,16 @@ SELECT 'TXT_KEY_BUILDING_RUSHMORE_HELP_CUT', '[COLOR_YIELD_FOOD]Mount Rushmore[E
 UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Terrain: [COLOR_CYAN]Mountain (range 2)[ENDCOLOR][NEWLINE][ICON_BULLET]Feature: [COLOR_CYAN]Forest[ENDCOLOR]'||Text WHERE Tag ='TXT_KEY_BUILDING_RUSHMORE_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=2);
 UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Terrain: [COLOR_CYAN]Mountain (range 2)[ENDCOLOR]'||Text WHERE Tag ='TXT_KEY_BUILDING_RUSHMORE_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=1);
 ----------------------------------------------------
--- !!! HERE FINISHED TEXT REWORK
-----------------------------------------------------
 -- Statue of Liberty
 INSERT INTO Language_en_US (Tag, Text) 
-VALUES ('TXT_KEY_WONDER_STATUE_OF_LIBERTY_HELP_CUT', '[COLOR_YIELD_FOOD]Statue of Liberty[ENDCOLOR] is your sign towards other communities, that your development is the best way to rule the world ([COLOR_MAGENTA]free Policy[ENDCOLOR]). Such a confidence increase trust of your citizens, who become more productive in all spheres of life (+1[ICON_PRODUCTION]/All Specialists).');
+VALUES ('TXT_KEY_WONDER_STATUE_OF_LIBERTY_HELP_CUT', 'Beauty and magnificence of [COLOR_YIELD_FOOD]Statue of Liberty[ENDCOLOR] emerging from the sea is a showcase of your great prosperity. Smart decisions ([COLOR_MAGENTA]free Policy[ENDCOLOR]) translate into your citizens'' overall trust increasing their productivity and effectiveness (+1[ICON_PRODUCTION]/all Specialists). This Wonder plays also a representative role (+1 [ICON_CULTURE]) for both: your citizens, who can admire it directly from the adjacent city, and also for immigrants traveling across the ocean for better future.');
 				
 UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Special: [COLOR_UNIT_TEXT]Freedom[ENDCOLOR][NEWLINE][ICON_BULLET]Terrain: [COLOR_CYAN]Coast[ENDCOLOR][NEWLINE][ICON_BULLET]City: [COLOR_CYAN]8 active Specialists[ENDCOLOR]'||IFNULL(Text, '') WHERE Tag ='TXT_KEY_WONDER_STATUE_OF_LIBERTY_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=2);
 UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Special: [COLOR_UNIT_TEXT]Freedom[ENDCOLOR][NEWLINE][ICON_BULLET]Terrain: [COLOR_CYAN]Coast[ENDCOLOR]'||IFNULL(Text, '') WHERE Tag ='TXT_KEY_WONDER_STATUE_OF_LIBERTY_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=1);
 ----------------------------------------------------
 -- Empire State Building
 INSERT INTO Language_en_US (Tag, Text) 
-VALUES ('TXT_KEY_BUILDING_EMPIRE_STATE_BUILDING_HELP_CUT', 'Becoming rich is in your blood, so construction of [COLOR_YIELD_FOOD]Empire State Building[ENDCOLOR] is inevitable (+1[ICON_GOLD]/All Specialists). It is a [COLOR_YIELD_FOOD]Stock Exchange[ENDCOLOR] ([COLOR_YIELD_FOOD]free[ENDCOLOR]), were bankers generate huge profits and people gather to change their future ([COLOR_YIELD_GOLD]free [ICON_GREAT_PEOPLE][ENDCOLOR]).');
+VALUES ('TXT_KEY_BUILDING_EMPIRE_STATE_BUILDING_HELP_CUT', 'Multiple right decicions made your finances so firm that you can invest in real estate development or... build something that will multiply your profits (+1[ICON_GOLD]/all Specialists). [COLOR_YIELD_FOOD]Empire State Building[ENDCOLOR] is an ideal example of such a construction, an effective [COLOR_YIELD_FOOD]Stock Exchange[ENDCOLOR] ([COLOR_YIELD_FOOD]free[ENDCOLOR]), where bankers from whole country gather and generate income. It''s the key to make new contacts, so desired by a top level community you are aspiring ([COLOR_YIELD_GOLD]free [ICON_GREAT_PEOPLE][ENDCOLOR]).');
 				
 UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Plot: [COLOR_CYAN]Flat[ENDCOLOR][NEWLINE][ICON_BULLET]Improved Resource: [ICON_RES_ALUMINUM]'||IFNULL(Text, '') WHERE Tag ='TXT_KEY_BUILDING_EMPIRE_STATE_BUILDING_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=2);
 UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Plot: [COLOR_CYAN]Flat[ENDCOLOR]'||IFNULL(Text, '') WHERE Tag ='TXT_KEY_BUILDING_EMPIRE_STATE_BUILDING_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=1);
@@ -1494,18 +1492,9 @@ UPDATE Language_en_US SET Text = REPLACE(Text, 'The Prophet Muhammed', 'Prophet 
 UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Special: [COLOR_UNIT_TEXT]Order[ENDCOLOR][NEWLINE][ICON_BULLET]Terrain: [COLOR_CYAN]Tundra[ENDCOLOR], [COLOR_NEGATIVE_TEXT]Coast[ENDCOLOR]'||IFNULL(Text, '') WHERE Tag ='TXT_KEY_WONDER_KREMLIN_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=2);
 UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Special: [COLOR_UNIT_TEXT]Order[ENDCOLOR][NEWLINE][ICON_BULLET]Terrain: [COLOR_NEGATIVE_TEXT]Coast[ENDCOLOR]'||IFNULL(Text, '') WHERE Tag ='TXT_KEY_WONDER_KREMLIN_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=1);
 ----------------------------------------------------
--- Motherland Calls
-INSERT INTO Language_en_US (Tag, Text) 
-VALUES ('TXT_KEY_BUILDING_MOTHERLAND_CALLS_HELP_CUT', '[COLOR_YIELD_FOOD]Motherland Calls[ENDCOLOR] strengthen internal security using a [COLOR_YIELD_FOOD]Police Station[ENDCOLOR] ([COLOR_YIELD_FOOD]free[ENDCOLOR]) and you will be able to motivate more troops in this city (+100% of [ICON_CITIZEN] as [ICON_SILVER_FIST]). Maintanence of your city infrastructure is much lower (-10%[ICON_GOLD][ICON_GOLD] Maintenance) and your enemies become less successful in pillaging (Enemies cannot restore HP or gain [ICON_GOLD] from Pillaging).');
-
-UPDATE Language_en_US SET Text = REPLACE(Text, '."', '."[NEWLINE]- Unknown author[NEWLINE]') WHERE Tag ='TXT_KEY_BUILDING_MOTHERLAND_CALLS_QUOTE';
-			
-UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Terrain: [COLOR_NEGATIVE_TEXT]Coast[ENDCOLOR][NEWLINE][ICON_BULLET]Plot: [COLOR_CYAN]Hill[ENDCOLOR][NEWLINE][ICON_BULLET]Feature: [COLOR_CYAN]River[ENDCOLOR]'||IFNULL(Text, '') WHERE Tag ='TXT_KEY_BUILDING_MOTHERLAND_CALLS_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=2);
-UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Plot: [COLOR_CYAN]Hill[ENDCOLOR]'||IFNULL(Text, '') WHERE Tag ='TXT_KEY_BUILDING_MOTHERLAND_CALLS_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=1);
-----------------------------------------------------
 -- Cristo Redentor
 INSERT INTO Language_en_US (Tag, Text) 
-VALUES ('TXT_KEY_WONDER_CRISTO_REDENTOR_HELP_CUT', '[COLOR_YIELD_FOOD]Cristo Redentor[ENDCOLOR] is an invitation for tourists from all over the world (+25[ICON_TOURISM]) and will make your [COLOR_YIELD_FOOD]Hotels[ENDCOLOR] (+2[ICON_CULTURE]; +2[ICON_GOLDEN_AGE]; +2[ICON_TOURISM]) an important part of your fortune.');
+VALUES ('TXT_KEY_WONDER_CRISTO_REDENTOR_HELP_CUT', '[COLOR_YIELD_FOOD]Cristo Redentor[ENDCOLOR], enormous religious sculpture, brings towards its feet countless tourists from all over the world (+25[ICON_TOURISM]). These people will not only spend time watching this astonishing creation (+5 [ICON_CULTURE]), sometimes by flying on a helicopter above its head, but also spend much of their time in many [COLOR_YIELD_FOOD]Hotels[ENDCOLOR] (+2[ICON_CULTURE]; +2[ICON_GOLDEN_AGE]; +2[ICON_TOURISM]) spread out on this remote continent. It is an invitation send to those undecided ones: "Come and see me!"');
 
 UPDATE Language_en_US SET Text = REPLACE(Text, 'The Bible, Matthew 25:28', '"The Bible: Matthew 11:25-28"') WHERE Tag ='TXT_KEY_WONDER_CRISTOREDENTOR_QUOTE';
 
@@ -1514,7 +1503,7 @@ UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICO
 ----------------------------------------------------
 -- Broadway
 INSERT INTO Language_en_US (Tag, Text) 
-VALUES ('TXT_KEY_WONDER_BROADWAY_HELP_CUT', '[COLOR_YIELD_FOOD]Broadway[ENDCOLOR] is a perfect place for talented musicians ([COLOR_YIELD_GOLD]free [ICON_GREAT_MUSICIAN][ENDCOLOR]), who can present here fruits of their imagination (3[ICON_GW_MUSIC], if themed: [ICON_GOLD]), and every future construction in this city will be awarded by them (250[ICON_CULTURE]/Construction).');
+VALUES ('TXT_KEY_WONDER_BROADWAY_HELP_CUT', 'Actors and musicians dream about performing in places like [COLOR_YIELD_FOOD]Broadway[ENDCOLOR], the cultural center (+2 [ICON_CULTURE]) where some unexpected talents can be born ([COLOR_YIELD_GOLD]free [ICON_GREAT_MUSICIAN][ENDCOLOR]). Everyone can choose from a variety of spectacles and concerts (3[ICON_GW_MUSIC], if themed: [ICON_GOLD], [ICON_CULTURE], [ICON_TOURISM]), and what''s more important, the constant developement of your city will tranlate into bigger community, thus even bigger cultural impact on your society (250[ICON_CULTURE]/Construction).');
 
 UPDATE Language_en_US SET Text = Text||'[NEWLINE]----------------[NEWLINE]' WHERE Tag ='TXT_KEY_WONDER_BROADWAY_HELP';
 				
@@ -1523,7 +1512,7 @@ UPDATE Language_en_US SET Text = Text||'All requirements (including lua):[NEWLIN
 ----------------------------------------------------
 -- Prora
 INSERT INTO Language_en_US (Tag, Text) 
-VALUES ('TXT_KEY_WONDER_PRORA_RESORT_HELP_CUT', '[COLOR_YIELD_FOOD]Prora[ENDCOLOR] recreation center makes your citizens happier (+1[ICON_HAPPINESS_1]; +1[ICON_HAPPINESS_1]/2 [COLOR_MAGENTA]Policies[ENDCOLOR]) and pushes them to develop more efiiciently ([COLOR_MAGENTA]free Policy[ENDCOLOR]). Additionally it will protect your future wonder constructions (lower enemy chance to: Sabotage Wonder) and award soldiers devastating enemy lands (25[ICON_CULTURE]/Pillaging).');
+VALUES ('TXT_KEY_WONDER_PRORA_RESORT_HELP_CUT', '[COLOR_YIELD_FOOD]Prora[ENDCOLOR] is a monstrous project, developed to show the inmensity of your leadership, giving the average people place to spend their leisure time (+1[ICON_HAPPINESS_1]). This recreation center, thanks to socializing and specially designed leisures encourage them for developement ([COLOR_MAGENTA]free Policy[ENDCOLOR]) and increase their devotion to the party (+1[ICON_HAPPINESS_1]/2 [COLOR_MAGENTA]Policies[ENDCOLOR]). This covertly embedded indoctrination will surely pay off during wartime (25[ICON_CULTURE]/Pillaging).');
 				
 UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Special: [COLOR_UNIT_TEXT]Autocracy[ENDCOLOR][NEWLINE][ICON_BULLET]Plot: [COLOR_CYAN]Flat[ENDCOLOR][NEWLINE][ICON_BULLET]Terrain: [COLOR_CYAN]Coast[ENDCOLOR]'||IFNULL(Text, '') WHERE Tag ='TXT_KEY_WONDER_PRORA_RESORT_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=2);
 UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Special: [COLOR_UNIT_TEXT]Autocracy[ENDCOLOR][NEWLINE][ICON_BULLET]Plot: [COLOR_CYAN]Flat[ENDCOLOR]'||IFNULL(Text, '') WHERE Tag ='TXT_KEY_WONDER_PRORA_RESORT_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=1);
@@ -1534,6 +1523,8 @@ VALUES ('TXT_KEY_BUILDING_ALCATRAZ_HELP_CUT', '[COLOR_YIELD_FOOD]Alcatraz[ENDCOL
 				
 UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Terrain: [COLOR_CYAN]Coast[ENDCOLOR], [COLOR_CYAN]Island (1-5-tile)[ENDCOLOR]'||IFNULL(Text, '') WHERE Tag ='TXT_KEY_BUILDING_ALCATRAZ_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=2);
 UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Terrain: [COLOR_CYAN]Coast[ENDCOLOR]'||IFNULL(Text, '') WHERE Tag ='TXT_KEY_BUILDING_ALCATRAZ_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=1);
+----------------------------------------------------
+-- !!! HERE FINISHED TEXT REWORK
 ----------------------------------------------------
 ----------------------------------------------------
 -- Great Hall of the People
@@ -1726,10 +1717,19 @@ UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICO
 ----------------------------------------------------
 -- Pentagon
 INSERT INTO Language_en_US (Tag, Text) 
-VALUES ('TXT_KEY_WONDER_PENTAGON_HELP_CUT', '[COLOR_YIELD_FOOD]Pentagon[ENDCOLOR] focuses on military abilities of your cities (+1[ICON_SILVER_FIST][ICON_SILVER_FIST]; +2 global City Air Cap). Increased forces for production of your planes (+50%[ICON_PRODUCTION], +20 XP/[COLOR_YIELD_GOLD]Airplane[ENDCOLOR]; 2 [COLOR_YIELD_GOLD]free Jet Fighters[ENDCOLOR]. And it can even more, thanks to hidden intelligence agency, making your spies more effective (higher chance to: Disrupt [ICON_PRODUCTION]).');
+VALUES ('TXT_KEY_WONDER_PENTAGON_HELP_CUT', 'Huge army requires sufficient headquarters, something like [COLOR_YIELD_FOOD]Pentagon[ENDCOLOR], where crucial decisions about the army (+10[ICON_SILVER_FIST]; +2 global City Air Cap) or espionage (80[ICON_RESEARCH]/identified [ICON_SPY]) might undergo a careful analysis before acceptance. What''s more, the military personnel who reside there, can approve latest designs improving your constantly evolving air forces (+50%[ICON_PRODUCTION], +20 XP/[COLOR_YIELD_GOLD]Airplane[ENDCOLOR]; 2 [COLOR_YIELD_GOLD]free Jet Fighters[ENDCOLOR]).');
 				
 UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Special: [COLOR_MAGENTA]Imperialism Finisher[ENDCOLOR][NEWLINE][ICON_BULLET]Feature: [COLOR_CYAN]River[ENDCOLOR][NEWLINE][ICON_BULLET]Improvement: [COLOR_CYAN]Citadel[ENDCOLOR]/[COLOR_CYAN]Fort[ENDCOLOR]'||IFNULL(Text, '') WHERE Tag ='TXT_KEY_WONDER_PENTAGON_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=2);
 UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Special: [COLOR_MAGENTA]Imperialism Finisher[ENDCOLOR][NEWLINE][ICON_BULLET]Improvement: [COLOR_CYAN]Citadel[ENDCOLOR]/[COLOR_CYAN]Fort[ENDCOLOR]'||IFNULL(Text, '') WHERE Tag ='TXT_KEY_WONDER_PENTAGON_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=1);
+----------------------------------------------------
+-- Motherland Calls
+INSERT INTO Language_en_US (Tag, Text) 
+VALUES ('TXT_KEY_BUILDING_MOTHERLAND_CALLS_HELP_CUT', 'If you think of a monumental sculpture shaping minds of your citizens (+1[ICON_CULTURE]), you can surely remind [COLOR_YIELD_FOOD]Motherland Calls[ENDCOLOR]. It''s a reflection of the deep indoctrination, being the result of total control of every aspect of their lives by the local [COLOR_YIELD_FOOD]Police Stations[ENDCOLOR] ([COLOR_YIELD_FOOD]free[ENDCOLOR]). Intimidated community is taught to live in overall poverty (-10%[ICON_GOLD][ICON_GOLD] Maintenance) and when the mighty leader calls, they will march in his army side by side (+50% of [ICON_CITIZEN] as [ICON_SILVER_FIST]).');
+
+UPDATE Language_en_US SET Text = REPLACE(Text, '."', '."[NEWLINE]- Unknown author[NEWLINE]') WHERE Tag ='TXT_KEY_BUILDING_MOTHERLAND_CALLS_QUOTE';
+			
+UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Terrain: [COLOR_NEGATIVE_TEXT]Coast[ENDCOLOR][NEWLINE][ICON_BULLET]Plot: [COLOR_CYAN]Hill[ENDCOLOR][NEWLINE][ICON_BULLET]Feature: [COLOR_CYAN]River[ENDCOLOR]'||IFNULL(Text, '') WHERE Tag ='TXT_KEY_BUILDING_MOTHERLAND_CALLS_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=2);
+UPDATE Language_en_US SET Text = 'All requirements (including lua):[NEWLINE][ICON_BULLET]Plot: [COLOR_CYAN]Hill[ENDCOLOR]'||IFNULL(Text, '') WHERE Tag ='TXT_KEY_BUILDING_MOTHERLAND_CALLS_HELP' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=1);
 ----------------------------------------------------
 -- Bletchley Park
 INSERT INTO Language_en_US (Tag, Text) 

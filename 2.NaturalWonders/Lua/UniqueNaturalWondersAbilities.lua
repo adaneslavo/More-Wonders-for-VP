@@ -47,7 +47,12 @@ local g_tNaturalWonder = {
 	GameInfoTypes["FEATURE_MARIANA_B"],
 	GameInfoTypes["FEATURE_MARIANA_C"],
 	GameInfoTypes["FEATURE_DANXIA_A"],
-	GameInfoTypes["FEATURE_DANXIA_B"]			-- 45
+	GameInfoTypes["FEATURE_DANXIA_B"],			-- 45
+	GameInfoTypes["FEATURE_PAMUKKALE"],
+	GameInfoTypes["FEATURE_LENCOIS"],
+	GameInfoTypes["FEATURE_MAUNA_KEA_A"],
+	GameInfoTypes["FEATURE_MAUNA_KEA_B"],
+	GameInfoTypes["FEATURE_MAUNA_KEA_C"]
 }
 
 local g_tNaturalWonderDummy = {
@@ -95,7 +100,12 @@ local g_tNaturalWonderDummy = {
 	GameInfoTypes["BUILDING_DUMMY_MARIANA_B"],
 	GameInfoTypes["BUILDING_DUMMY_MARIANA_C"],
 	nil,
-	nil													-- 45
+	nil,												-- 45
+	GameInfoTypes["BUILDING_DUMMY_PAMUKKALE"],					-- placed in wonder spot
+	GameInfoTypes["BUILDING_DUMMY_LENCOIS"],					-- placed in wonder spot
+	GameInfoTypes["BUILDING_DUMMY_MAUNA_KEA_A"],				-- placed in wonder spot
+	GameInfoTypes["BUILDING_DUMMY_MAUNA_KEA_B"],				-- placed in wonder spot
+	GameInfoTypes["BUILDING_DUMMY_MAUNA_KEA_C"]			-- 50	-- placed in wonder spot
 }
 
 local g_tNaturalWonderOwner = {}
@@ -116,7 +126,7 @@ local g_tNaturalWonderRealBuilding = {}
 	for i = 1, g_iWonderWithDummies do
 		g_tNaturalWonderRealBuilding[i] = false
 	end
-	g_tNaturalWonderRealBuilding[26] = true -- Mt. Paektu
+	g_tNaturalWonderRealBuilding[26] = true		-- Mt. Paektu
 
 
 -- table for placement a dummy building in particular City instead of Capital
@@ -128,6 +138,11 @@ local g_tNaturalWonderLocalBuilding = {}
 	g_tNaturalWonderLocalBuilding[9] = true		-- Mt. Fuji
 	g_tNaturalWonderLocalBuilding[39] = true	-- Seongsan Ilchulbong
 	g_tNaturalWonderLocalBuilding[40] = true	-- Delicate Arch
+	g_tNaturalWonderLocalBuilding[46] = true	-- Pamukkale
+	g_tNaturalWonderLocalBuilding[47] = true	-- Lencois Maranhenses
+	g_tNaturalWonderLocalBuilding[48] = true	-- Mauna Kea
+	g_tNaturalWonderLocalBuilding[49] = true	-- Mauna Kea
+	g_tNaturalWonderLocalBuilding[50] = true	-- Mauna Kea
 
 
 -- tables for placement more than one dummy bulding per wonder

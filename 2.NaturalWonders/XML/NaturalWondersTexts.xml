@@ -181,7 +181,7 @@
 			<Text>[NEWLINE][ICON_BULLET]+5% [ICON_TOURISM] in the Empire</Text>
 		</Row>
 		<Row Tag="TXT_KEY_MORE_NATURAL_WONDERS_EXTENDED_FEATURE_RETBA">
-			<Text>[NEWLINE][ICON_BULLET]+5% [ICON_FOOD] in the Empire[NEWLINE][ICON_BULLET]+10% [ICON_FOOD] in the Empire during [ICON_HAPPINESS_1] WLTKD[NEWLINE][ICON_BULLET]grants 15 [ICON_TOURISM] every time a [ICON_CITIZEN] Citizen is born, scaling with Era</Text>
+			<Text>[NEWLINE][ICON_BULLET]+5% [ICON_FOOD] in the Empire[NEWLINE][ICON_BULLET]additional +10% [ICON_FOOD] in the Empire during [ICON_HAPPINESS_1] WLTKD[NEWLINE][ICON_BULLET]grants 15 [ICON_TOURISM] every time a [ICON_CITIZEN] Citizen is born, scaling with Era</Text>
 		</Row>
 		<Row Tag="TXT_KEY_MORE_NATURAL_WONDERS_EXTENDED_FEATURE_BERMUDA_A">
 			<Text></Text>
@@ -196,7 +196,7 @@
 			<Text>[NEWLINE][ICON_BULLET]+1 [ICON_RESEARCH] to all [ICON_RES_FISH] [COLOR_GREY]Fish[ENDCOLOR] and [ICON_RES_TROPICAL_FISH] [COLOR_GREY]Tropical Fish[ENDCOLOR][NEWLINE][ICON_BULLET]grants 25 [ICON_TOURISM] every time a [COLOR_YIELD_GOLD]Civilian Unit[ENDCOLOR] is created</Text>
 		</Row>
 		<Row Tag="TXT_KEY_MORE_NATURAL_WONDERS_EXTENDED_FEATURE_DALLOL">
-			<Text>[NEWLINE][ICON_BULLET]+1 [ICON_RES_SYLVITE] [COLOR_GREY]Sylvite[ENDCOLOR][NEWLINE][ICON_BULLET]-5% [ICON_HAPPINESS_3] Boredom in the Empire</Text>
+			<Text>[NEWLINE][ICON_BULLET]+1 [ICON_RES_SYLVITE] [COLOR_GREY]Sylvite[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_MORE_NATURAL_WONDERS_EXTENDED_FEATURE_MT_PAEKTU">
 			<Text>[NEWLINE][ICON_BULLET]first owner gets an Unique Building in the City nearby: [COLOR_YIELD_FOOD]Altar of the Born under the Mountain[ENDCOLOR] with an unique [ICON_GW_ART] Great Work of Art ([COLOR_CULTURE_STORED]Kim Il-sung and Kim Jong-il standing at the peak of Mount Paektu[ENDCOLOR]), and other bonuses</Text>
@@ -257,6 +257,21 @@
 		</Row>
 		<Row Tag="TXT_KEY_MORE_NATURAL_WONDERS_EXTENDED_FEATURE_MARIANA_C">
 			<Text>[NEWLINE][ICON_BULLET]grants 7 XP to each newly created [COLOR_YIELD_GOLD]Submarine Unit[ENDCOLOR] in the Empire[NEWLINE][ICON_BULLET]grants 10 [ICON_RESEARCH] every time a [ICON_GOLDEN_AGE] Golden Age starts, scaling with Era</Text>
+		</Row>
+		<Row Tag="TXT_KEY_MORE_NATURAL_WONDERS_EXTENDED_FEATURE_PAMUKKALE">
+			<Text>[NEWLINE][ICON_BULLET]+2 [ICON_TOURISM] to [COLOR_YIELD_FOOD]Hospital[ENDCOLOR] and [COLOR_YIELD_FOOD]Hotel[ENDCOLOR] in nearby City[NEWLINE][ICON_BULLET][COLOR_YIELD_GOLD]Land Military Units[ENDCOLOR] garrisoned in nearby City recover 5 HP each turn regardless of action</Text>
+		</Row>
+		<Row Tag="TXT_KEY_MORE_NATURAL_WONDERS_EXTENDED_FEATURE_LENCOIS">
+			<Text>[NEWLINE][ICON_BULLET]+1 [ICON_FOOD] to [COLOR_CITY_GREEN]River[ENDCOLOR] tiles in nearby City[NEWLINE][ICON_BULLET]+1 [ICON_CULTURE] to all Scientists[NEWLINE]</Text>
+		</Row>
+		<Row Tag="TXT_KEY_MORE_NATURAL_WONDERS_EXTENDED_FEATURE_MAUNA_KEA_A">
+			<Text>[NEWLINE][ICON_BULLET]+1 [ICON_RESEARCH] to [COLOR_YIELD_FOOD]Observatory[ENDCOLOR] in nearby City[NEWLINE][ICON_BULLET]+1 [ICON_PRODUCTION] in nearby City for every [ICON_CITY_STATE] [COLOR_YIELD_FOOD]City-State Friend[ENDCOLOR][NEWLINE][ICON_BULLET]+1 [ICON_PRODUCTION] and +1 [ICON_RESEARCH] in nearby City for every [ICON_CITY_STATE] [COLOR_YIELD_FOOD]City-State Ally[ENDCOLOR].</Text>
+		</Row>
+		<Row Tag="TXT_KEY_MORE_NATURAL_WONDERS_EXTENDED_FEATURE_MAUNA_KEA_B">
+			<Text>[NEWLINE][ICON_BULLET]+1 [ICON_RESEARCH] to [COLOR_YIELD_FOOD]Observatory[ENDCOLOR] in nearby City[NEWLINE][ICON_BULLET]+1 [ICON_PRODUCTION] in nearby City for every [ICON_CITY_STATE] City-State Friend[NEWLINE][ICON_BULLET]+1 [ICON_PRODUCTION] and +1 [ICON_RESEARCH] in nearby City for every [ICON_CITY_STATE] City-State Ally.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_MORE_NATURAL_WONDERS_EXTENDED_FEATURE_MAUNA_KEA_C">
+			<Text>[NEWLINE][ICON_BULLET]+1 [ICON_RESEARCH] to [COLOR_YIELD_FOOD]Observatory[ENDCOLOR] in nearby City[NEWLINE][ICON_BULLET]+1 [ICON_PRODUCTION] in nearby City for every [ICON_CITY_STATE] City-State Friend[NEWLINE][ICON_BULLET]+1 [ICON_PRODUCTION] and +1 [ICON_RESEARCH] in nearby City for every [ICON_CITY_STATE] City-State Ally.</Text>
 		</Row>
 
 		
@@ -410,6 +425,21 @@
 			<Text></Text>
 		</Row>
 		<Row Tag="TXT_KEY_MORE_NATURAL_WONDERS_EXTENDED_MAP_FEATURE_MARIANA_C">
+			<Text></Text>
+		</Row>
+		<Row Tag="TXT_KEY_MORE_NATURAL_WONDERS_EXTENDED_MAP_FEATURE_PAMUKKALE">
+			<Text></Text>
+		</Row>
+		<Row Tag="TXT_KEY_MORE_NATURAL_WONDERS_EXTENDED_MAP_FEATURE_LENCOIS">
+			<Text></Text>
+		</Row>
+		<Row Tag="TXT_KEY_MORE_NATURAL_WONDERS_EXTENDED_MAP_FEATURE_MAUNA_KEA_A">
+			<Text></Text>
+		</Row>
+		<Row Tag="TXT_KEY_MORE_NATURAL_WONDERS_EXTENDED_MAP_FEATURE_MAUNA_KEA_B">
+			<Text></Text>
+		</Row>
+		<Row Tag="TXT_KEY_MORE_NATURAL_WONDERS_EXTENDED_MAP_FEATURE_MAUNA_KEA_C">
 			<Text></Text>
 		</Row>
 
@@ -567,6 +597,21 @@
 		</Row>
 		<Row Tag="TXT_KEY_MORE_NATURAL_WONDERS_QUOTE_FEATURE_MARIANA_C">
 			<Text>"There have been more people on the surface of the moon than to the bottom of the Mariana Trench."[NEWLINE] - James Cameron[NEWLINE]</Text>
+		</Row>
+		<Row Tag="TXT_KEY_MORE_NATURAL_WONDERS_QUOTE_FEATURE_PAMUKKALE">
+			<Text>"Near the Mesogis, opposite Laodicea, is Hierapolis, where are hot springs, and the Plutonium, both of which have some singular properties. The water of the springs is so easily consolidated and becomes stone, that if it is conducted through water-courses dams are formed consisting of a single piece of stone."[NEWLINE] - Strabo[NEWLINE]</Text>
+		</Row>
+		<Row Tag="TXT_KEY_MORE_NATURAL_WONDERS_QUOTE_FEATURE_LENCOIS">
+			<Text>"Nothing here holds its shape for long. The dunes shift. The lagoons appear and disappear. Footprints vanish. The only constant in Lençóis Maranhenses, I realised, is change - and the people who have learned, over generations, to live with it."[NEWLINE] - Carla Vianna, BBC[NEWLINE]</Text>
+		</Row>
+		<Row Tag="TXT_KEY_MORE_NATURAL_WONDERS_QUOTE_FEATURE_MAUNA_KEA_A">
+			<Text>"I heard we could see about 12,000 lights in the sky, although it felt like 12 million. The Milky Way was a starry, gauzy veil. We even saw two shooting stars. Truly, it was one of those clear nights where you can see forever!"[NEWLINE] - Kathryn W. Armstrong[NEWLINE][NEWLINE]"There's no place like Mauna Kea for astronomy."[NEWLINE] - Paul Coleman[NEWLINE]</Text>
+		</Row>
+		<Row Tag="TXT_KEY_MORE_NATURAL_WONDERS_QUOTE_FEATURE_MAUNA_KEA_B">
+			<Text>"I heard we could see about 12,000 lights in the sky, although it felt like 12 million. The Milky Way was a starry, gauzy veil. We even saw two shooting stars. Truly, it was one of those clear nights where you can see forever!"[NEWLINE] - Kathryn W. Armstrong[NEWLINE][NEWLINE]"There's no place like Mauna Kea for astronomy."[NEWLINE] - Paul Coleman[NEWLINE]</Text>
+		</Row>
+		<Row Tag="TXT_KEY_MORE_NATURAL_WONDERS_QUOTE_FEATURE_MAUNA_KEA_C">
+			<Text>"I heard we could see about 12,000 lights in the sky, although it felt like 12 million. The Milky Way was a starry, gauzy veil. We even saw two shooting stars. Truly, it was one of those clear nights where you can see forever!"[NEWLINE] - Kathryn W. Armstrong[NEWLINE][NEWLINE]"There's no place like Mauna Kea for astronomy."[NEWLINE] - Paul Coleman[NEWLINE]</Text>
 		</Row>
 		
 
@@ -802,7 +847,7 @@
 			<Gender>neuter:no_article</Gender>
 		</Row>
 		<Row Tag="TXT_KEY_CIV5_FEATURES_ARCH_TEXT">
-			<Text>Delicate Arch, located in Arches National Park near Moab, Utah, is one of the most famous natural rock formations in the United States and an enduring symbol of the American Southwest. The freestanding sandstone arch, rising about 16 meters (52 feet) high and 14 meters (46 feet) wide, was formed over millions of years through erosion of Entrada Sandstone, shaped by wind, water, and frost. Native American cultures, including the Ute and Paiute peoples, once inhabited the region, leaving behind rock art that can still be found near the arch. Although it was long known locally, Delicate Arch gained national prominence in the 20th century as part of the movement to preserve Utah’s unique landscapes, eventually becoming an icon featured on Utah license plates, postage stamps, and countless photographs.[NEWLINE][NEWLINE]Today, Delicate Arch is the most visited and photographed feature in Arches National Park, attracting hundreds of thousands of visitors annually. The hike to the arch, a moderately strenuous 5-kilometer (3-mile) round trip, has become a popular pilgrimage for travelers seeking to witness the formation up close, especially at sunset when the red rock glows brilliantly against the desert sky. Beyond its visual appeal, Delicate Arch is also a symbol of endurance and natural beauty, embodying the fragile balance of erosion and time that defines the Colorado Plateau. Strict conservation measures protect the site, ensuring that this natural wonder remains preserved for future generations as both a geological marvel and a cultural emblem of Utah.</Text>
+			<Text>Delicate Arch, located in Arches National Park near Moab, Utah, is one of the most famous natural rock formations in the United States and an enduring symbol of the American Southwest. The freestanding sandstone arch, rising about 16 meters (52 feet) high and 14 meters (46 feet) wide, was formed over millions of years through erosion of Entrada Sandstone, shaped by wind, water, and frost. Native American cultures, including the Ute and Paiute peoples, once inhabited the region, leaving behind rock art that can still be found near the arch. Although it was long known locally, Delicate Arch gained national prominence in the 20th century as part of the movement to preserve Utah's unique landscapes, eventually becoming an icon featured on Utah license plates, postage stamps, and countless photographs.[NEWLINE][NEWLINE]Today, Delicate Arch is the most visited and photographed feature in Arches National Park, attracting hundreds of thousands of visitors annually. The hike to the arch, a moderately strenuous 5-kilometer (3-mile) round trip, has become a popular pilgrimage for travelers seeking to witness the formation up close, especially at sunset when the red rock glows brilliantly against the desert sky. Beyond its visual appeal, Delicate Arch is also a symbol of endurance and natural beauty, embodying the fragile balance of erosion and time that defines the Colorado Plateau. Strict conservation measures protect the site, ensuring that this natural wonder remains preserved for future generations as both a geological marvel and a cultural emblem of Utah.</Text>
 		</Row>
 
 
@@ -831,20 +876,50 @@
 
 
 
-		<Row Tag="TXT_KEY_FEATURE_MARIANA_A">
-			<Text>Mariana Trench (main)</Text>
-			<Gender>neuter:no_article</Gender>
-		</Row>
-		<Row Tag="TXT_KEY_FEATURE_MARIANA_B">
-			<Text>Mariana Trench (side)</Text>
-			<Gender>neuter:no_article</Gender>
-		</Row>
-		<Row Tag="TXT_KEY_FEATURE_MARIANA_C">
-			<Text>Mariana Trench (side)</Text>
+		<Row Tag="TXT_KEY_FEATURE_MARIANA">
+			<Text>Mariana Trench</Text>
 			<Gender>neuter:no_article</Gender>
 		</Row>
 		<Row Tag="TXT_KEY_CIV5_FEATURES_MARIANA_TEXT">
 			<Text>The Mariana Trench, located in the western Pacific Ocean east of the Mariana Islands, is the deepest natural trench on Earth, plunging to about 10,984 meters (36,037 feet) at its lowest known point, called the Challenger Deep. Formed by the subduction of the Pacific Plate beneath the smaller Mariana Plate, the trench is a striking example of plate tectonics in action. It was first identified during the Challenger expedition (1872–1876), one of the pioneering scientific voyages to study the world's oceans. In 1960, U.S. Navy Lieutenant Don Walsh and Swiss oceanographer Jacques Piccard made history by descending to the Challenger Deep in the submersible Trieste, marking the first manned exploration of the trench's abyss. Since then, only a handful of people, including filmmaker James Cameron in 2012, have reached its depths, underscoring both the difficulty and significance of such expeditions.[NEWLINE][NEWLINE]Today, the Mariana Trench is a focal point of scientific research and human curiosity. Its extreme environment-characterized by crushing pressures, near-freezing temperatures, and perpetual darkness- hosts unique life forms, including microbes, amphipods, and other organisms adapted to survive under extraordinary conditions. Studies of these ecosystems provide insight into the resilience of life and have implications for biotechnology and the search for extraterrestrial organisms. The trench also plays an important role in understanding Earth's geology and climate regulation, as subduction zones recycle oceanic crust and influence seismic activity. Both a symbol of human exploration and a reminder of how much remains unknown, the Mariana Trench represents the ultimate frontier of Earth's oceans.</Text>
+		</Row>
+
+
+
+		<Row Tag="TXT_KEY_FEATURE_PAMUKKALE">
+			<Text>Pamukkale</Text>
+			<Gender>neuter:no_article</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_FEATURES_PAMUKKALE_TEXT">
+			<Text>Pamukkale, meaning "cotton castle" in Turkish, is a natural site in Denizli Province in southwestern Turkey. The ancient Greek city of Hierapolis was built on top of the travertine formation which is in total about 2,700 metres long, 600 m wide and 160 m high. It can be seen from the hills on the opposite side of the valley. This area has been drawing visitors to its thermal springs since the time of classical antiquity. Dripping slowly down the mountainside, mineral-rich waters collect in and cascade down the mineral terraces, into pools below. It was added as a UNESCO World Heritage Site in 1988 along with Hierapolis.[NEWLINE][NEWLINE]Pamukkale's terraces are made of travertine, a sedimentary rock deposited by mineral water from the hot springs. In this area, there are 17 hot springs with temperatures ranging from 35 °C to 100 °C. The water that emerges from the spring is transported 320 metres to the head of the travertine terraces. When the water, supersaturated with calcium carbonate, reaches the surface, carbon dioxide de-gasses from it, and calcium carbonate is deposited and eventually crystallized into travertine.[NEWLINE][NEWLINE]Pamukkale is one of the most visited natural sites in Turkey, attracting more than two million visitors annually. Tourists can bathe in designated thermal pools, including the famous Cleopatra's Pool, where ancient marble columns lie submerged. To protect the delicate travertine terraces, UNESCO and local authorities regulate the water flow and periodically close certain sections, allowing the formations to regenerate naturally. These efforts aim to preserve Pamukkale's unique landscape for future generations while supporting the local economy through sustainable tourism.</Text>
+		</Row>
+
+
+
+		<Row Tag="TXT_KEY_FEATURE_LENCOIS">
+			<Text>Lençóis Maranhenses</Text>
+			<Gender>neuter:no_article</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_FEATURES_LENCOIS_TEXT">
+			<Text>Lençóis Maranhenses is a national park in Maranhão state in northeastern Brazil. The 155,000 ha park includes 70 km of coastline along the Atlantic Ocean, an interior composed of rolling sand dunes and two oases. During the rainy season, the valleys among the dunes fill with freshwater lagoons, prevented from draining by the impermeable rock beneath. The park is home to a range of species, including four listed as endangered, and has become a popular destination for ecotourists.[NEWLINE][NEWLINE]While much of the park has the appearance of a desert, the area receives about 1,200 millimetres of rain per year, while deserts, by definition, receive less than 250 millimetres annually. The sand is carried to the park from the interior of the continent by the Parnaíba and Preguiças rivers, where it is then driven back inland up to 50 kilometres by winds, creating a series of sand dunes rising as much as 40 metres tall. During the rainy season, the rainstorms fill the spaces among the dunes with fresh water lagoons of up to 100 metres in length and 3 metres in depth, and together comprising as much as 41% of the area of the park. The water in the lagoons is prevented from draining by a layer of impermeable rock located beneath the sandy surface. When the dry season returns, the pools quickly evaporate, losing as much as 1 metre of depth per month.[NEWLINE][NEWLINE]The lagoons are home to a number of fish and insect species, including the wolf fish, which burrows down into wet layers of mud and remains dormant during the dry season. Besides the dunes that form the centerpiece of the park, the ecosystem also includes area of restinga and mangrove ecosystems. The park is home to four species listed on the Brazilian List of Endangered Species: the Scarlet Ibis, the Neotropical Otter , the Oncilla and the West Indian Manatee. The park also includes 133 species of plants, 112 species of birds, and at least 42 species of reptiles.</Text>
+		</Row>
+
+
+
+		<Row Tag="TXT_KEY_FEATURE_MAUNA_KEA_A">
+			<Text>Mauna Kea (primary)</Text>
+			<Gender>neuter:no_article</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_FEATURE_MAUNA_KEA_B">
+			<Text>Mauna Kea (secondary)</Text>
+			<Gender>neuter:no_article</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_FEATURE_MAUNA_KEA_C">
+			<Text>Mauna Kea (tertiary)</Text>
+			<Gender>neuter:no_article</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_FEATURES_MAUNA_KEA_TEXT">
+			<Text>Mauna Kea is a dormant shield volcano, the highest point in Hawaii of 4,207.3 meters above sea level. It is unusually topographically prominent for its height: its prominence from under the ocean which is 9,330 m, rivaled only by Mount Everest. That's why some authorities have labeled Mauna Kea the tallest mountain in the world. It is about one million years old and thus passed the most active shield stage of life hundreds of thousands of years ago. Mauna Kea last erupted 6,000 to 4,000 years ago and is now thought to be dormant.[NEWLINE][NEWLINE]In Hawaiian religion, the peaks of the island of Hawai'i are sacred. An ancient law allowed only high-ranking ali'i to visit its peak. Ancient Hawaiians living on the slopes of Mauna Kea relied on its extensive forests for food, and quarried the dense volcano-glacial basalts on its flanks for tool production. When Europeans arrived in the late 18th century, settlers introduced cattle, sheep, and game animals, many of which became feral and began to damage the volcano's ecological balance.[NEWLINE][NEWLINE]With its high elevation, dry environment, and stable airflow, Mauna Kea's summit is one of the best sites in the world for astronomical observation. Since the creation of an access road in 1964, thirteen telescopes funded by eleven countries have been constructed at the summit. The Maunakea Observatories are used for scientific research across the electromagnetic spectrum and comprise the largest such facility in the world. Their construction on a landscape considered sacred by Native Hawaiians continues to be a topic of debate to this day.</Text>
 		</Row>
 	</Language_en_US>
 </GameData>

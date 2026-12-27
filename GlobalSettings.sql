@@ -96,17 +96,19 @@ UPDATE CustomModOptions SET Value = 1 WHERE Name = 'PLOTS_EXTENSIONS';
 UPDATE Resources SET Hills = 1  WHERE Type = 'RESOURCE_SALT';
 UPDATE Resources SET Hills = 1  WHERE Type = 'RESOURCE_COPPER';
 UPDATE Resources SET Flatlands = 1  WHERE Type = 'RESOURCE_COAL';
+
 -- additional combat classes for promotions
 INSERT OR REPLACE INTO Language_en_US 
 			(Tag,										Text) 
-VALUES		('TXT_KEY_UNITCOMBAT_SPECIAL_PEOPLE',		'Great People');
+VALUES		('TXT_KEY_UNITCOMBAT_WORKBOAT',				'Workboat'),
+			('TXT_KEY_UNITCOMBAT_SPECIAL_PEOPLE',		'Great People');
 
 INSERT OR REPLACE INTO UnitCombatInfos 
 			(Type,							Description) 
-VALUES		('UNITCOMBAT_SPECIAL_PEOPLE',	'TXT_KEY_UNITCOMBAT_SPECIAL_PEOPLE');
+VALUES		('UNITCOMBAT_WORKBOAT',			'TXT_KEY_UNITCOMBAT_WORKBOAT'),
+			('UNITCOMBAT_SPECIAL_PEOPLE',	'TXT_KEY_UNITCOMBAT_SPECIAL_PEOPLE');
 
-UPDATE Units SET CombatClass = 'UNITCOMBAT_ARCHAEOLOGIST'	WHERE Type ='UNIT_ARCHAEOLOGIST';
-UPDATE Units SET CombatClass = 'UNITCOMBAT_SIEGE'			WHERE Type ='UNIT_ASSYRIAN_SIEGE_TOWER';
+UPDATE Units SET CombatClass = 'UNITCOMBAT_SIEGE'			WHERE Type ='UNIT_SIEGE_TOWER';
 UPDATE Units SET CombatClass = 'UNITCOMBAT_SPECIAL_PEOPLE'	WHERE Special ='SPECIALUNIT_PEOPLE';
 --------------------------------------------------------------
 --------------------------------------------------------------

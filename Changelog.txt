@@ -1,4 +1,52 @@
 MW Changelog:
+v26 (future):
+- added models for new Natural Wonders;
+- Mariana Trench: got new model from @Tomatekh;
+
+v25:
+- adapted to VP 5.5 changes:
+	- updated World Wonder texts with recent balance changes;
+	- adapted to Worker/Workboat changes:
+		- revived Workboat for some rare cases (f.e. Great Blue Hole);
+		- added Workboat Combat Type where needed;
+		- new Builds dedicated for Great Blue Hole now have some new or missing tags added added (Time, ShowInPedia, ShowInTechTree, CanBeEmbarked);
+		- added new Builds to a Worker;
+		- added trigger for new Builds to be added to custom units (f.e. Te'aat from UCS);
+- added:
+	- added code for potential 3 new Natural Wonders (I wait for models from @zai4z; all art by @gwennog; they are blocked for now):
+		- Lencois Maranhenses (1-tile);
+		- Mauna Kea (3-tile; triangle);
+		- Pamukkale (1-tile);
+	- replaced 7 old ugly Natural wonders' icons with fresh new stuff from @gwennog;
+	- Tropical Fish: now they are spawned on map at the start of the game, close to equatorial area (number depends on the map size);
+- changed:
+	- rebalanced almost all of the Natural Wonders' yields:
+		- total rework of some Natural Wonders (f.e. Bioluminescent Bay, Galapagos, Ha Long Bay or Mt. Paektu);
+		- lowering and evening out total yield output:
+			- 1-tile wonders now have maximum 25 yields on Information Era (now start with 4 instead of 6 yields);
+			- 2-tile wonders now have maximum 27 yields (split on two, so more or less 13 yields per tile) on Information Era;
+			- 3-tile wonders now have maximum 30 yields (split on three, so 10 yields per tile) on Information Era (with one exception, 33);
+		- reducing the overall Tourism and Golden Age Points output;
+		- increasing the overall Food and Production output;
+		- evening out some "middle" yields like Gold, Science, Culture and Faith;
+		- making bigger differences between particular Natural Wonders with similar yields;
+	- Empire State Building: lost its micro Culture boost;
+	- Harmandir Sahib: further nerf by reducing the number of buildings boosted with Food to 8 (was 11);
+	- Pentagon: removed Great Merchant Points, because they do not fit the theme;
+	- removed "LostOnGifting" parameter from VP promotions gifted by Natural Wonders; adjusted promotion texts;
+	- reworked another 7 Wonder Popup Flavour Texts (slowly we are getting to the end);
+- fixed:
+	- Aurora: brought it back over water tiles;
+	- Dallol: fixed popup text still mentioning Unhappiness reduction;
+	- Fountain of Youth: Everlasting Youth is now given also to Archer and Siege units;
+	- Krakatoa: 
+		- now gives bonus to Scientists locally as intended;
+		- deleted relic global bonus to Science;
+	- Mariana Trench: now all tiles have the same name;
+	- Motherland Calls: replaced old tag with new one to activate all the modmod changes;
+	- replaced problematic em-dashes and en-dashes with hyphens;
+	- minor text tweaks and fixes;
+
 v24.12:
 - updated Diplomatic Units' icons;
 - now Diplomats from Angkor Wat grant additional 10 Resting Influence;

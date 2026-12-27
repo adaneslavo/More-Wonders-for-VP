@@ -36,6 +36,9 @@
 --		* Zhangye Danxia (27):		2-tile wonder; has only tile changes method; changes adjacent coast to desert;
 --		* Mariana Trench (28):		3-tile wonder; creates a rift;
 --		* Delicate Arch (29):		has only tile changes method; changes tile to hills;
+--		* Pamukkale (30):			has only tile changes method; adds some forests and hills around;
+--		* Lencois Maranhenses (31):	has only tile changes method; changes core tile and adjacent to desert;
+--		* Mauna Kea (32):			3-tile wonder; spawns close to islands on open sea;
 --		
 --		* Adds a latitude check for all water-based natural wonders in this function. Unlike land-based NW's, these are too flexible and need more restrictions.
 --		  (With the new latitude check keeping them away from the polar areas, the ice checks aren't really needed anymore, but I kept them in for modders.)
@@ -709,18 +712,19 @@ function NWCustomEligibility(x, y, method_number)
 
 		if eTerrainType ~= eTerrainOcean then return false end
 
-		local pSWPlot = Map.PlotDirection(x, y, tDirectionTypes[4])
+		local pSWPlot = Map.PlotDirection(x, y, DIRECTION_SOUTHWEST)
 		if pSWPlot:GetTerrainType() ~= eTerrainOcean then return false end
 		
-		local pNWPlot = Map.PlotDirection(x, y, tDirectionTypes[6])
+		local pNWPlot = Map.PlotDirection(x, y, DIRECTION_NORTHWEST)
 		if pNWPlot:GetTerrainType() ~= eTerrainOcean then return false end
 
 		local iSWX = pSWPlot:GetX()
 		local iSWY = pSWPlot:GetY()
 		local iNWX = pNWPlot:GetX()
 		local iNWY = pNWPlot:GetY()
+
 		local iLandMain, iLandSide1, iLandSide2 = 0, 0, 0
-		local pEPlot = Map.PlotDirection(x, y, tDirectionTypes[2])
+		local pEPlot = Map.PlotDirection(x, y, DIRECTION_EAST)
 		
 		if pEPlot:GetTerrainType() == eTerrainCoast and pEPlot:IsAdjacentToLand() then
 			iLandMain = iLandMain + 1
@@ -761,6 +765,143 @@ function NWCustomEligibility(x, y, method_number)
 		return true
 	elseif method_number == 29 then
 		-- reserved: Delicate Arch
+	elseif method_number == 30 then
+		-- reserved: Pamukkale
+	elseif method_number == 31 then
+		-- LENCOIS MARANHENSES
+		local pPlot = Map.GetPlot(x, y)
+
+		if pPlot == nil then return false end
+
+		local bIsRiver = pPlot:IsRiver()
+
+		if not bIsRiver then return false end
+
+		local iNumberDesert = 0
+		local iNumberCoast = 0
+		
+		for i, direction in ipairs(tDirectionTypes) do
+			local pAdjacentPlot = Map.PlotDirection(x, y, direction)
+				
+			if pAdjacentPlot == nil then return false end
+				
+			local eAdjacentTerrain = pAdjacentPlot:GetTerrainType()
+
+			if eAdjacentTerrain == eTerrainCoast then
+				if pAdjacentPlot:IsLake() then return false end
+				
+				iNumberCoast = iNumberCoast + 1
+			elseif eAdjacentTerrain == eTerrainDesert then
+				iNumberDesert = iNumberDesert + 1
+			end
+		end
+
+		if iNumberCoast < 2 or iNumberCoast > 4 or iNumberDesert == 0 then return false end
+
+		return true
+	elseif method_number == 32 then
+		-- MEAUN KEA
+		local pMainPlot = Map.GetPlot(x, y)		
+		
+		if pMainPlot == nil then return false end
+		if not pMainPlot:IsWater() then return false end
+		if pMainPlot:IsLake() then return false end
+
+		local iWaterArea = Map.GetNumTilesOfLandmass(pMainPlot:GetLandmass())
+		
+		if iWaterArea < 100 then return false end
+
+		local pSEPlot = Map.PlotDirection(x, y, DirectionTypes.DIRECTION_SOUTHEAST)
+		
+		if pSEPlot == nil then return false end
+		if not pSEPlot:IsWater() then return false end
+		
+		local pSWPlot = Map.PlotDirection(x, y, DirectionTypes.DIRECTION_SOUTHWEST)
+
+		if pSWPlot == nil then return false end
+		if not pSWPlot:IsWater() then return false end
+		
+		local iNumLandN, iNumLandSE, iNumLandSW = 0, 0, 0
+		
+		local tDirectionsTop = {
+			DirectionTypes.DIRECTION_NORTHWEST,
+			DirectionTypes.DIRECTION_NORTHEAST,
+			DirectionTypes.DIRECTION_WEST,
+			DirectionTypes.DIRECTION_EAST
+		}
+		local tDirectionsBottomRight = {
+			DirectionTypes.DIRECTION_EAST,
+			DirectionTypes.DIRECTION_SOUTHEAST,
+			DirectionTypes.DIRECTION_SOUTHWEST
+		}
+		local tDirectionsBottomLeft = {
+			DirectionTypes.DIRECTION_SOUTHWEST,
+			DirectionTypes.DIRECTION_WEST
+		}
+
+		for i, direction in ipairs(tDirectionsTop) do
+			local pAdjacentPlot = Map.PlotDirection(x, y, direction)
+
+			if pAdjacentPlot == nil then return false end
+			if pAdjacentPlot:GetTerrainType() == eTerrainSnow then return false end
+
+			if pAdjacentPlot:GetPlotType() ~= ePlotOcean then
+				local iLandArea = Map.GetNumTilesOfLandmass(pAdjacentPlot:GetLandmass())
+		
+				if iLandArea > 10 then return false end
+
+				iNumLandN = iNumLandN + 1
+			end
+		end
+
+		local iSEX = pSEPlot:GetX()
+		local iSEY = pSEPlot:GetY()
+
+		for i, direction in ipairs(tDirectionsBottomRight) do
+			local pAdjacentPlot = Map.PlotDirection(iSEX, iSEY, direction)
+
+			if pAdjacentPlot == nil then return false end
+			if pAdjacentPlot:GetTerrainType() == eTerrainSnow then return false end
+
+			if pAdjacentPlot:GetPlotType() ~= ePlotOcean  then
+				local iLandArea = Map.GetNumTilesOfLandmass(pAdjacentPlot:GetLandmass())
+		
+				if iLandArea > 10 then return false end
+
+				iNumLandSE = iNumLandSE + 1
+			end
+		end
+
+		local iSWX = pSWPlot:GetX()
+		local iSWY = pSWPlot:GetY()
+
+		for i, direction in ipairs(tDirectionsBottomLeft) do
+			local pAdjacentPlot = Map.PlotDirection(iSWX, iSWY, direction)
+
+			if pAdjacentPlot == nil then return false end
+			if pAdjacentPlot:GetTerrainType() == eTerrainSnow then return false end
+
+			if pAdjacentPlot:GetPlotType() ~= ePlotOcean then
+				local iLandArea = Map.GetNumTilesOfLandmass(pAdjacentPlot:GetLandmass())
+		
+				if iLandArea > 10 then return false end
+
+				iNumLandSW = iNumLandSW + 1
+			end
+		end
+		
+		if iNumLandN < 1 and iNumLandSE < 1 and iNumLandSW < 1 then return false end
+		if iNumLandN > 0 and (iNumLandSE > 0 or iNumLandSW > 0) then return false end
+		if iNumLandSE > 0 and (iNumLandN > 0 or iNumLandSW > 0) then return false end
+		if iNumLandSW > 0 and (iNumLandN > 0 or iNumLandSE > 0) then return false end
+
+		local iNumLandSum = iNumLandN + iNumLandSE + iNumLandSW
+		
+		print("MAUNA_KEA", iNumLandN, iNumLandSE, iNumLandSW)
+
+		if iNumLandSum < 1 or iNumLandSum > 4 then return false end
+		
+		return true
 	elseif method_number == 100 then
 		-- dummy
 		return false
@@ -835,7 +976,7 @@ function NWCustomPlacement(x, y, row_number, method_number)
 
 	local iW, iH = Map.GetGridSize()
 	
-	print("NWCP", method_number, x, y)
+	--print("NWCP", method_number, x, y)
 	if method_number == 1 then
 		-- GREAT BARRIER REEF
 		-- Totally new method;
@@ -2553,7 +2694,7 @@ function NWCustomPlacement(x, y, row_number, method_number)
 		for i, direction in ipairs(tDirectionTypes) do
 			local pAdjacentPlot = Map.PlotDirection(x, y, direction)
 
-			if pAdjacentPlot and pAdjacentPlot:GetPlotType() ~= ePlotOcean then
+			if pAdjacentPlot then
 				table.insert(tPossiblePlots, pAdjacentPlot)
 			end
 		end
@@ -2705,8 +2846,8 @@ function NWCustomPlacement(x, y, row_number, method_number)
 		end
 	elseif method_number == 28 then
 		-- MARIANA TRENCH
-		local pSWPlot = Map.PlotDirection(x, y, tDirectionTypes[4])
-		local pNWPlot = Map.PlotDirection(x, y, tDirectionTypes[6])
+		local pSWPlot = Map.PlotDirection(x, y, DirectionTypes.DIRECTION_SOUTHWEST)
+		local pNWPlot = Map.PlotDirection(x, y, DirectionTypes.DIRECTION_NORTHWEST)
 		
 		pSWPlot:SetTerrainType(eTerrainOcean, false, false)
 		pNWPlot:SetTerrainType(eTerrainOcean, false, false)
@@ -2717,6 +2858,131 @@ function NWCustomPlacement(x, y, row_number, method_number)
 		-- DELICATE ARCH
 		local pPlot = Map.GetPlot(x, y)
 		pPlot:SetPlotType(ePlotHill, false, false)
+	elseif method_number == 30 then
+		-- PAMUKKALE
+		local pPlot = Map.GetPlot(x, y)
+		
+		pPlot:SetTerrainType(eTerrainGrass, false, false)
+
+		local iNumberHills = 0
+		local iNumberGrass = 0
+		local iNumberForests = 0
+		local iNumberJungle = 0
+		local tPotentialGrass = {}
+		local tPotentialForestOrJungle = {}
+		
+		for i, direction in ipairs(tDirectionTypes) do
+			local pAdjacentPlot = Map.PlotDirection(x, y, direction)
+			local eAdjacentPlot = pAdjacentPlot:GetPlotType()
+			local eAdjacentTerrain = pAdjacentPlot:GetTerrainType()
+			local eAdjacentFeature = pAdjacentPlot:GetFeatureType()
+			
+			if eAdjacentPlot ~= ePlotMountain and eAdjacentPlot ~= ePlotOcean then
+				if eAdjacentTerrain == eTerrainGrass then
+					iNumberGrass = iNumberGrass + 1
+				else
+					table.insert(tPotentialGrass, pAdjacentPlot)
+				end
+
+				if eAdjacentFeature == eFeatureForest then
+					iNumberForests = iNumberForests + 1
+				elseif eAdjacentFeature == eFeatureJungle then
+					iNumberJungle = iNumberJungle + 1
+				elseif eAdjacentFeature == -1 then
+					if eAdjacentTerrain ~= eTerrainDesert then
+						table.insert(tPotentialForestOrJungle, pAdjacentPlot)
+					end
+				end
+			end
+		end
+		
+		local bMoreJungle = iNumberForests < iNumberJungle
+		local pChosenPlot = nil
+
+		print("PAMUKKALE", "GRASS:", iNumberGrass, #tPotentialGrass, "FORESTS:", iNumberForests, iNumberJungle, bMoreJungle, #tPotentialForestOrJungle)
+
+		while #tPotentialGrass > 0 and iNumberGrass < 2 do
+			pChosenPlot = table.remove(tPotentialGrass, Game.Rand(#tPotentialGrass, "Choose plot for a grassland around Pamukkale") + 1)
+			pChosenPlot:SetTerrainType(eTerrainGrass, false, false)
+			iNumberGrass = iNumberGrass + 1
+			
+			print("PAMUKKALE_GRASS_PLACED", pChosenPlot:GetX(), pChosenPlot:GetY())
+
+			local eFeatureType = pChosenPlot:GetFeatureType()
+
+			if eFeatureType == -1 then
+				table.insert(tPotentialForestOrJungle, pChosenPlot)
+				print("PAMUKKALE_FOREST_FOR_GRASS_ADDED")
+			end
+		end
+
+		while #tPotentialForestOrJungle > 0 and (iNumberForests + iNumberJungle) < 3 do
+			pChosenPlot = table.remove(tPotentialForestOrJungle, Game.Rand(#tPotentialForestOrJungle, "Choose plot for a forest or jungle around Pamukkale") + 1)
+			
+			if bMoreJungle then
+				pChosenPlot:SetFeatureType(eFeatureJungle)
+				iNumberJungle = iNumberJungle + 1
+				print("PAMUKKALE_JUNGLE_PLACED", pChosenPlot:GetX(), pChosenPlot:GetY())
+			else
+				pChosenPlot:SetFeatureType(eFeatureForest)
+				iNumberForests = iNumberForests + 1
+				print("PAMUKKALE_FOREST_PLACED", pChosenPlot:GetX(), pChosenPlot:GetY())
+			end
+		end
+	elseif method_number == 31 then
+		-- LENCOIS MARANHENSES
+		local pPlot = Map.GetPlot(x, y)
+		pPlot:SetPlotType(ePlotFlat, false, false)
+		pPlot:SetTerrainType(eTerrainDesert, false, false)
+
+		for i, direction in ipairs(tDirectionTypes) do
+			local pAdjacentPlot = Map.PlotDirection(x, y, direction)
+			
+			if pAdjacentPlot:GetPlotType() ~= ePlotOcean then
+				pAdjacentPlot:SetTerrainType(eTerrainDesert, false, false)
+
+				if pAdjacentPlot:GetFeatureType() == eFeatureForest then
+					pAdjacentPlot:SetFeatureType(eFeatureJungle)
+					print("LENCOIS_CHANGED_TO_JUNGLE")
+				end
+			end
+		end
+	elseif method_number == 32 then
+		-- MAUNA KEA
+		local pPlot = Map.GetPlot(x, y)
+		local pSEPlot = Map.PlotDirection(x, y, DirectionTypes.DIRECTION_SOUTHEAST)
+		local pSWPlot = Map.PlotDirection(x, y, DirectionTypes.DIRECTION_SOUTHWEST)
+
+		pPlot:SetTerrainType(eTerrainCoast, false, false)
+		pSEPlot:SetTerrainType(eTerrainCoast, false, false)
+		pSWPlot:SetTerrainType(eTerrainCoast, false, false)
+
+		pSEPlot:SetFeatureType(GameInfoTypes.FEATURE_MAUNA_KEA_B)
+		pSWPlot:SetFeatureType(GameInfoTypes.FEATURE_MAUNA_KEA_C)
+
+		for i, direction in ipairs(tDirectionTypes) do
+			local pAdjacentPlot = Map.PlotDirection(x, y, direction)
+			
+			if pAdjacentPlot:GetPlotType() == ePlotOcean then
+				pAdjacentPlot:SetTerrainType(eTerrainCoast, false, false)
+			end
+		end
+
+		for i, direction in ipairs(tDirectionTypes) do
+			local pAdjacentPlot = Map.PlotDirection(pSEPlot:GetX(), pSEPlot:GetY(), direction)
+			
+			if pAdjacentPlot:GetPlotType() == ePlotOcean then
+				pAdjacentPlot:SetTerrainType(eTerrainCoast, false, false)
+			end
+		end
+
+		for i, direction in ipairs(tDirectionTypes) do
+			local pAdjacentPlot = Map.PlotDirection(pSWPlot:GetX(), pSWPlot:GetY(), direction)
+			
+			if pAdjacentPlot:GetPlotType() == ePlotOcean then
+				pAdjacentPlot:SetTerrainType(eTerrainCoast, false, false)
+			end
+		end
 	end
 end
 ------------------------------------------------------------------------------

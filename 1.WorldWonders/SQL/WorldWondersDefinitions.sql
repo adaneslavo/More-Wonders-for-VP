@@ -1941,7 +1941,7 @@
 				(BuildingType,			YieldType,		Yield)
 	VALUES		('BUILDING_HARMANDIR',	'YIELD_FAITH',	2);
 
-	INSERT INTO Building_BuildingClassYieldChanges (BuildingType,			BuildingClassType,	YieldType,		YieldChange)
+	/*INSERT INTO Building_BuildingClassYieldChanges (BuildingType,			BuildingClassType,	YieldType,		YieldChange)
 	SELECT DISTINCT									'BUILDING_HARMANDIR',	a.BuildingClass,	'YIELD_FOOD',	1
 	FROM Buildings a, BuildingClasses b, Building_YieldChanges c
 	WHERE a.BuildingClass = b.Type AND a.Type = c.BuildingType
@@ -1950,7 +1950,7 @@
 		AND c.YieldType = 'YIELD_FAITH'
 		/*AND NOT a.BuildingClass IN (SELECT BuildingClassType FROM Belief_BuildingClassFaithPurchase)*/;
 
-		CREATE TRIGGER IF NOT EXISTS MWHarmandirFoodBonus
+		/*CREATE TRIGGER IF NOT EXISTS MWHarmandirFoodBonus
 		AFTER INSERT ON Building_YieldChanges
 		WHEN NEW.YieldType = 'YIELD_FAITH'
 			AND NEW.BuildingType IN (SELECT Type FROM Buildings WHERE IsDummy = 0 AND Cost != -1)
@@ -1961,7 +1961,14 @@
 			SELECT		'BUILDING_HARMANDIR',	Type,					'YIELD_FOOD',	1
 			FROM BuildingClasses
 			WHERE DefaultBuilding = NEW.BuildingType;
-		END;
+		END;*/
+		
+		-- ability limited due to being op (so we cut the number of buildings that grant additional yields)
+		INSERT INTO Building_BuildingClassYieldChanges (BuildingType,			BuildingClassType,	YieldType,		YieldChange)
+		SELECT											'BUILDING_HARMANDIR',	BuildingClass,		'YIELD_FOOD',	1
+		FROM Buildings
+		WHERE Type IN ('BUILDING_SHRINE', 'BUILDING_SMOKEHOUSE', 'BUILDING_WALLS', 'BUILDING_ARENA', 
+					   'BUILDING_TEMPLE', 'BUILDING_CIRCUS', 'BUILDING_WORKSHOP', 'BUILDING_ZOO');
 	---------------------------------------------------------
 	INSERT INTO Building_Flavors 	
 				(BuildingType, 			FlavorType,			Flavor)
@@ -3662,12 +3669,12 @@
 --------------------------------------------------------------------------------------------------------------------------------------------
 --------------------------------------------------------------------------------------------------------------------------------------------
 -- MOTHERLAND CALLS
-	UPDATE Buildings SET Cost = 2350 WHERE Type = 'BUILDING_MOTHERLAND_STATUE';
-	UPDATE Buildings SET NumPoliciesNeeded = 24, PrereqTech = 'TECH_NUCLEAR_FISSION' WHERE Type = 'BUILDING_MOTHERLAND_STATUE';
-	UPDATE Buildings SET WonderSplashAnchor = 'C,T' WHERE Type = 'BUILDING_MOTHERLAND_STATUE';
+	UPDATE Buildings SET Cost = 2350 WHERE Type = 'BUILDING_MOTHERLAND_CALLS';
+	UPDATE Buildings SET NumPoliciesNeeded = 24, PrereqTech = 'TECH_NUCLEAR_FISSION' WHERE Type = 'BUILDING_MOTHERLAND_CALLS';
+	UPDATE Buildings SET WonderSplashAnchor = 'C,T' WHERE Type = 'BUILDING_MOTHERLAND_CALLS';
 	---------------------------------------------------------
-	UPDATE Buildings SET /*IsNoCoast = 1, */Hill = 1, River = 1 WHERE Type = 'BUILDING_MOTHERLAND_STATUE' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=2);
-	UPDATE Buildings SET Hill = 1 WHERE Type = 'BUILDING_MOTHERLAND_STATUE' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=1);
+	UPDATE Buildings SET /*IsNoCoast = 1, */Hill = 1, River = 1 WHERE Type = 'BUILDING_MOTHERLAND_CALLS' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=2);
+	UPDATE Buildings SET Hill = 1 WHERE Type = 'BUILDING_MOTHERLAND_CALLS' AND EXISTS (SELECT * FROM COMMUNITY WHERE Type='MW-SETTING-REQUIREMENT' AND Value=1);
 --------------------------------------------------------------------------------------------------------------------------------------------
 --------------------------------------------------------------------------------------------------------------------------------------------
 -- REVOLUTIONARY_MUSEUM (NEW)
@@ -4475,9 +4482,9 @@ WHERE Type IN (SELECT 'BUILDING_'||WType FROM MWfVPConfig WHERE WActive = 0);
 		DELETE FROM Building_YieldChanges WHERE YieldType = 'YIELD_CULTURE' AND BuildingType = 'BUILDING_HUBBLE';
 		DELETE FROM Building_YieldChanges WHERE YieldType = 'YIELD_CULTURE' AND BuildingType = 'BUILDING_INTERNATIONAL_SPACE_STATION';
 		DELETE FROM Building_YieldChanges WHERE YieldType = 'YIELD_CULTURE' AND BuildingType = 'BUILDING_GRAND_CANAL';
+		DELETE FROM Building_YieldChanges WHERE YieldType = 'YIELD_CULTURE' AND BuildingType = 'BUILDING_EMPIRE_STATE_BUILDING';		
 		DELETE FROM Building_YieldChanges WHERE YieldType = 'YIELD_CULTURE' AND BuildingType = 'BUILDING_CRYSTAL_PALACE';
 		DELETE FROM Building_YieldChanges WHERE YieldType = 'YIELD_CULTURE' AND BuildingType = 'BUILDING_UN';
-		DELETE FROM Building_YieldChanges WHERE YieldType = 'YIELD_CULTURE' AND BuildingType = 'BUILDING_MOTHERLAND_STATUE';
 		DELETE FROM Building_YieldChanges WHERE YieldType = 'YIELD_CULTURE' AND BuildingType = 'BUILDING_PRORA_RESORT';
 		DELETE FROM Building_YieldChanges WHERE YieldType = 'YIELD_CULTURE' AND BuildingType = 'BUILDING_TWOKAY_FOODS_HQ';
 		DELETE FROM Building_YieldChanges WHERE YieldType = 'YIELD_CULTURE' AND BuildingType = 'BUILDING_TRADER_SIDS_HQ';
@@ -4491,6 +4498,8 @@ WHERE Type IN (SELECT 'BUILDING_'||WType FROM MWfVPConfig WHERE WActive = 0);
 	-- Himeji Castle:
 		UPDATE Buildings SET GreatPeopleRateChange = 1 WHERE Type = 'BUILDING_HIMEJI_CASTLE';
 		INSERT INTO Building_YieldChanges (BuildingType, YieldType, Yield) VALUES ('BUILDING_HIMEJI_CASTLE', 'YIELD_GREAT_GENERAL_POINTS', 1);
+	-- Pentagon
+		UPDATE Buildings SET SpecialistType = NULL, GreatPeopleRateChange = 0 WHERE Type = 'BUILDING_PENTAGON';
 	-- Petra
 		UPDATE Buildings SET SpecialistType = NULL, GreatPeopleRateChange = 0 WHERE Type = 'BUILDING_PETRA';
 		UPDATE Building_YieldChanges SET Yield = 3 WHERE BuildingType = 'BUILDING_PETRA';
@@ -4622,7 +4631,7 @@ UPDATE Buildings SET NumPoliciesNeeded = 23 WHERE Type = 'BUILDING_MILESTII_MICI
 UPDATE Buildings SET NumPoliciesNeeded = 24 WHERE Type = 'BUILDING_WHITE_SANDS' AND EXISTS (SELECT * FROM BuildingClasses WHERE Type='BUILDINGCLASS_DUMMY_EE');
 UPDATE Buildings SET NumPoliciesNeeded = 25 WHERE Type = 'BUILDING_MILLAU' AND EXISTS (SELECT * FROM BuildingClasses WHERE Type='BUILDINGCLASS_DUMMY_EE');
 UPDATE Buildings SET NumPoliciesNeeded = 25 WHERE Type = 'BUILDING_REVOLUTIONARY_MUSEUM' AND EXISTS (SELECT * FROM BuildingClasses WHERE Type='BUILDINGCLASS_DUMMY_EE');
-UPDATE Buildings SET NumPoliciesNeeded = 25 WHERE Type = 'BUILDING_MOTHERLAND_STATUE' AND EXISTS (SELECT * FROM BuildingClasses WHERE Type='BUILDINGCLASS_DUMMY_EE');
+UPDATE Buildings SET NumPoliciesNeeded = 25 WHERE Type = 'BUILDING_MOTHERLAND_CALLS' AND EXISTS (SELECT * FROM BuildingClasses WHERE Type='BUILDINGCLASS_DUMMY_EE');
 UPDATE Buildings SET NumPoliciesNeeded = 24 WHERE Type = 'BUILDING_SEED_VAULT' AND EXISTS (SELECT * FROM BuildingClasses WHERE Type='BUILDINGCLASS_DUMMY_EE');
 UPDATE Buildings SET NumPoliciesNeeded = 26 WHERE Type = 'BUILDING_TAIPEI' AND EXISTS (SELECT * FROM BuildingClasses WHERE Type='BUILDINGCLASS_DUMMY_EE');
 UPDATE Buildings SET NumPoliciesNeeded = 26 WHERE Type = 'BUILDING_SYDNEY_OPERA_HOUSE' AND EXISTS (SELECT * FROM BuildingClasses WHERE Type='BUILDINGCLASS_DUMMY_EE');
@@ -4707,7 +4716,7 @@ UPDATE Buildings SET Cost = 2400 WHERE Type = 'BUILDING_MILLAU' AND EXISTS (SELE
 UPDATE Buildings SET Cost = 2400 WHERE Type = 'BUILDING_ARECIBO' AND EXISTS (SELECT * FROM BuildingClasses WHERE Type='BUILDINGCLASS_DUMMY_EE');
 UPDATE Buildings SET Cost = 2400 WHERE Type = 'BUILDING_BLETCHLEY' AND EXISTS (SELECT * FROM BuildingClasses WHERE Type='BUILDINGCLASS_DUMMY_EE');
 UPDATE Buildings SET Cost = 2400 WHERE Type = 'BUILDING_THULE' AND EXISTS (SELECT * FROM BuildingClasses WHERE Type='BUILDINGCLASS_DUMMY_EE');
-UPDATE Buildings SET Cost = 2400 WHERE Type = 'BUILDING_MOTHERLAND_STATUE' AND EXISTS (SELECT * FROM BuildingClasses WHERE Type='BUILDINGCLASS_DUMMY_EE');
+UPDATE Buildings SET Cost = 2400 WHERE Type = 'BUILDING_MOTHERLAND_CALLS' AND EXISTS (SELECT * FROM BuildingClasses WHERE Type='BUILDINGCLASS_DUMMY_EE');
 UPDATE Buildings SET Cost = 2400 WHERE Type = 'BUILDING_REVOLUTIONARY_MUSEUM' AND EXISTS (SELECT * FROM BuildingClasses WHERE Type='BUILDINGCLASS_DUMMY_EE');
 UPDATE Buildings SET Cost = 2700 WHERE Type = 'BUILDING_JUMEIRAH' AND EXISTS (SELECT * FROM BuildingClasses WHERE Type='BUILDINGCLASS_DUMMY_EE');
 UPDATE Buildings SET Cost = 2700 WHERE Type = 'BUILDING_TAIPEI' AND EXISTS (SELECT * FROM BuildingClasses WHERE Type='BUILDINGCLASS_DUMMY_EE');

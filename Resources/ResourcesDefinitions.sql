@@ -24,7 +24,7 @@ VALUES		('TXT_KEY_RESOURCE_TERN',						'Tern Egg'),
 			('TXT_KEY_RESOURCE_SYLVITE_MONOPOLY',			'1 copy is granted by Dallol Natural Wonder. [COLOR_POSITIVE_TEXT]Monopoly Bonus:[ENDCOLOR] [COLOR_WATER_TEXT]Explosive Mixture[ENDCOLOR] promotion for all owned [COLOR_YIELD_GOLD]Siege Units[ENDCOLOR].'),
 			('TXT_KEY_RESOURCE_TROPICAL_FISH',				'Tropical Fish'),
 			('TXT_KEY_RESOURCE_TROPICAL_FISH_TEXT',			'TODO'),
-			('TXT_KEY_RESOURCE_TROPICAL_FISH_MONOPOLY',		'Can be spawned by Great Barrier Reef or Galapagos Natural Wonders.'),
+			('TXT_KEY_RESOURCE_TROPICAL_FISH_MONOPOLY',		'Can be spawned by Great Barrier Reef or Galapagos Natural Wonders. Can also occasionaly be found in equatorial lakes and seas.'),
 			('TXT_KEY_RESOURCE_TORTOISE',					'Giant Tortoise'),
 			('TXT_KEY_RESOURCE_TORTOISE_TEXT',				'TODO'),
 			('TXT_KEY_RESOURCE_TORTOISE_MONOPOLY',			'Can be spawned by Galapagos Natural Wonder. [COLOR_POSITIVE_TEXT]Monopoly Bonus:[ENDCOLOR] +10% [ICON_GOLDEN_AGE] Golden Age Length.');
