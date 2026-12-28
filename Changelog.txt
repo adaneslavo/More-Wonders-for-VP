@@ -1,7 +1,12 @@
 MW Changelog:
-v26 (future):
+v26 (to do):
 - added models for new Natural Wonders;
 - Mariana Trench: got new model from @Tomatekh;
+- fixed splash screens for HQs;
+
+v25.1:
+- quick fix for promotion Combat Types (missing or duplicate ones);
+- removed UNITCOMBAT_HELICOPTER from Everlasting Youth;
 
 v25:
 - adapted to VP 5.5 changes:
@@ -36,15 +41,15 @@ v25:
 	- removed "LostOnGifting" parameter from VP promotions gifted by Natural Wonders; adjusted promotion texts;
 	- reworked another 7 Wonder Popup Flavour Texts (slowly we are getting to the end);
 - fixed:
-	- Aurora: brought it back over water tiles;
+	- Aurora: brought it back over water tiles (it was taken from there because of a visual bug);
 	- Dallol: fixed popup text still mentioning Unhappiness reduction;
-	- Fountain of Youth: Everlasting Youth is now given also to Archer and Siege units;
+	- Fountain of Youth: Everlasting Youth is now given also to Archer and Siege units (why they weren't added in VP, I don't know);
 	- Krakatoa: 
 		- now gives bonus to Scientists locally as intended;
 		- deleted relic global bonus to Science;
 	- Mariana Trench: now all tiles have the same name;
 	- Motherland Calls: replaced old tag with new one to activate all the modmod changes;
-	- replaced problematic em-dashes and en-dashes with hyphens;
+	- replaced problematic em-dashes and en-dashes with hyphens in NaturalWondersCivilopediaTexts.sql file;
 	- minor text tweaks and fixes;
 
 v24.12:
